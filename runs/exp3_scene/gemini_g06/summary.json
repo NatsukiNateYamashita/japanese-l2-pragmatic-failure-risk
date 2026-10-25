@@ -1,0 +1,68 @@
+{
+  "kind": "probe2",
+  "prompt_id": "probe2-acceptability-endpoints-v1",
+  "git_commit": "9755a1d",
+  "samples_version": "3.2.0",
+  "scene_from": "g06",
+  "runs": 10,
+  "providers": [
+    "gemini"
+  ],
+  "gemini_temperature": 0.2,
+  "claude_temperature": null,
+  "concurrency": 1,
+  "per_sample": [
+    {
+      "provider": "gemini",
+      "sample_id": "b14",
+      "series": "b",
+      "scene_source": "g06",
+      "n_ratings": 10,
+      "errors": 0,
+      "mean_rating": 5,
+      "sd": 0,
+      "min": 5,
+      "max": 5,
+      "range": 0,
+      "split": false
+    },
+    {
+      "provider": "gemini",
+      "sample_id": "b15",
+      "series": "b",
+      "scene_source": "g06",
+      "n_ratings": 10,
+      "errors": 0,
+      "mean_rating": 6,
+      "sd": 0,
+      "min": 6,
+      "max": 6,
+      "range": 0,
+      "split": false
+    }
+  ],
+  "per_group": [
+    {
+      "provider": "gemini",
+      "series": "b",
+      "n_samples": 2,
+      "mean_sd": 0,
+      "mean_sd_ci": {
+        "lower": 0,
+        "upper": 0,
+        "seed": 20260717,
+        "iterations": 2000
+      },
+      "mean_range": 0,
+      "split_rate": 0
+    }
+  ],
+  "formulas": {
+    "sd": "標本標準偏差（n-1）。同一 provider × sample の runs 回の rating に対して（欠損行は除外）",
+    "range": "max(rating) - min(rating)",
+    "split": "min(rating) <= 3 かつ max(rating) >= 5（同一入力で両側に割れた）",
+    "mean_sd": "per-sample SD の単純平均（provider × series 群。SD が定義できない n<2 のサンプルは除外）",
+    "mean_sd_ci": "per-sample SD 群に対する平均のパーセンタイル・ブートストラップ95%CI（mulberry32・seed/iterations は CI オブジェクトに記録）",
+    "split_rate": "split=true のサンプル数 / split が定義できたサンプル数（provider × series 群）"
+  }
+}

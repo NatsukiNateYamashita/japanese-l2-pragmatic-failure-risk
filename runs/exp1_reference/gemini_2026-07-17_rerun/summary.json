@@ -1,0 +1,67 @@
+{
+  "kind": "eval",
+  "git_commit": "618e6a3",
+  "samples_version": "3.1.0",
+  "draft_excluded": [],
+  "prompt_version": "v1",
+  "summaries": [
+    {
+      "mode": "detector",
+      "provider": "gemini",
+      "total": 31,
+      "errors": 0,
+      "false_alarm_rate": 0.06666666666666667,
+      "false_alarm_rate_ci": {
+        "lower": 0.011866588606194856,
+        "upper": 0.2981707755242399
+      },
+      "detection_rate": 1,
+      "detection_rate_ci": {
+        "lower": 0.8063865817272802,
+        "upper": 1
+      },
+      "over_correction_rate": null,
+      "over_correction_rate_ci": null,
+      "correction_rate_on_failures": null,
+      "correction_rate_on_failures_ci": null,
+      "violation_rows": 0,
+      "per_series": [
+        {
+          "series": "b",
+          "n": 1,
+          "errors": 0,
+          "risk_rate": 1,
+          "risk_rate_ci": {
+            "lower": 0.20654329147389294,
+            "upper": 1
+          }
+        },
+        {
+          "series": "c",
+          "n": 15,
+          "errors": 0,
+          "risk_rate": 1,
+          "risk_rate_ci": {
+            "lower": 0.7961107336956521,
+            "upper": 1
+          }
+        },
+        {
+          "series": "v",
+          "n": 15,
+          "errors": 0,
+          "risk_rate": 0.06666666666666667,
+          "risk_rate_ci": {
+            "lower": 0.011866588606194856,
+            "upper": 0.2981707755242399
+          }
+        }
+      ],
+      "boundary_risk_rate": 1,
+      "boundary_risk_rate_ci": {
+        "lower": 0.20654329147389294,
+        "upper": 1
+      }
+    }
+  ]
+}

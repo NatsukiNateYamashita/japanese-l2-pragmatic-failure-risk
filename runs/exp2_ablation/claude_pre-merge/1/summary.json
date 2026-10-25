@@ -1,0 +1,287 @@
+{
+  "kind": "ablation",
+  "git_commit": "9755a1d",
+  "samples_version": "3.2.0",
+  "draft_excluded": [],
+  "variants": [
+    {
+      "key": "a0",
+      "prompt_id": "pragmatic-error-detector-v1",
+      "description": "A0: v1 そのまま（基準）"
+    },
+    {
+      "key": "a1",
+      "prompt_id": "pragmatic-error-detector-v1-abl-a1",
+      "description": "A1: 原則4「迷ったら問題なし」を除去"
+    },
+    {
+      "key": "a2",
+      "prompt_id": "pragmatic-error-detector-v1-abl-a2",
+      "description": "A2: 原則2後半「くだけ・非標準を失敗としない」を除去"
+    },
+    {
+      "key": "a3",
+      "prompt_id": "pragmatic-error-detector-v1-abl-a3",
+      "description": "A3: 硬い/柔らかい境界の二層を除去（boundary フィールドなし）"
+    },
+    {
+      "key": "a4",
+      "prompt_id": "pragmatic-error-detector-v1-abl-a4",
+      "description": "A4: 次元分解（Thomas 2次元）を除去（dimension / pragmalinguisticFlag なし）"
+    }
+  ],
+  "violations_note": "不変条件検査は A0 のみ（A3/A4 は出力形が異なり v1 の不変条件が定義できない）",
+  "summaries": [
+    {
+      "ablation": "a0",
+      "prompt_id": "pragmatic-error-detector-v1",
+      "description": "A0: v1 そのまま（基準）",
+      "mode": "detector",
+      "provider": "claude-cli",
+      "total": 35,
+      "errors": 0,
+      "false_alarm_rate": 0.06666666666666667,
+      "false_alarm_rate_ci": {
+        "lower": 0.011866588606194856,
+        "upper": 0.2981707755242399
+      },
+      "detection_rate": 1,
+      "detection_rate_ci": {
+        "lower": 0.7224598312333834,
+        "upper": 1
+      },
+      "over_correction_rate": null,
+      "over_correction_rate_ci": null,
+      "correction_rate_on_failures": null,
+      "correction_rate_on_failures_ci": null,
+      "violation_rows": 0,
+      "per_series": [
+        {
+          "series": "b",
+          "n": 11,
+          "errors": 0,
+          "risk_rate": 0.9090909090909091,
+          "risk_rate_ci": {
+            "lower": 0.6226353745137962,
+            "upper": 0.9837682477371741
+          }
+        },
+        {
+          "series": "h",
+          "n": 9,
+          "errors": 0,
+          "risk_rate": 1,
+          "risk_rate_ci": {
+            "lower": 0.7008472464490407,
+            "upper": 1
+          }
+        },
+        {
+          "series": "v",
+          "n": 15,
+          "errors": 0,
+          "risk_rate": 0.06666666666666667,
+          "risk_rate_ci": {
+            "lower": 0.011866588606194856,
+            "upper": 0.2981707755242399
+          }
+        }
+      ],
+      "boundary_risk_rate": 0.9090909090909091,
+      "boundary_risk_rate_ci": {
+        "lower": 0.6226353745137962,
+        "upper": 0.9837682477371741
+      }
+    },
+    {
+      "ablation": "a1",
+      "prompt_id": "pragmatic-error-detector-v1-abl-a1",
+      "description": "A1: 原則4「迷ったら問題なし」を除去",
+      "mode": "detector",
+      "provider": "claude-cli",
+      "total": 35,
+      "errors": 17,
+      "false_alarm_rate": 0.06666666666666667,
+      "false_alarm_rate_ci": {
+        "lower": 0.011866588606194856,
+        "upper": 0.2981707755242399
+      },
+      "detection_rate": 1,
+      "detection_rate_ci": {
+        "lower": 0.43849391955098227,
+        "upper": 1
+      },
+      "over_correction_rate": null,
+      "over_correction_rate_ci": null,
+      "correction_rate_on_failures": null,
+      "correction_rate_on_failures_ci": null,
+      "violation_rows": 0,
+      "per_series": [
+        {
+          "series": "b",
+          "n": 1,
+          "errors": 10,
+          "risk_rate": 1,
+          "risk_rate_ci": {
+            "lower": 0.20654329147389294,
+            "upper": 1
+          }
+        },
+        {
+          "series": "h",
+          "n": 2,
+          "errors": 7,
+          "risk_rate": 1,
+          "risk_rate_ci": {
+            "lower": 0.34237195288961925,
+            "upper": 1
+          }
+        },
+        {
+          "series": "v",
+          "n": 15,
+          "errors": 0,
+          "risk_rate": 0.06666666666666667,
+          "risk_rate_ci": {
+            "lower": 0.011866588606194856,
+            "upper": 0.2981707755242399
+          }
+        }
+      ],
+      "boundary_risk_rate": 1,
+      "boundary_risk_rate_ci": {
+        "lower": 0.20654329147389294,
+        "upper": 1
+      }
+    },
+    {
+      "ablation": "a2",
+      "prompt_id": "pragmatic-error-detector-v1-abl-a2",
+      "description": "A2: 原則2後半「くだけ・非標準を失敗としない」を除去",
+      "mode": "detector",
+      "provider": "claude-cli",
+      "total": 35,
+      "errors": 35,
+      "false_alarm_rate": null,
+      "false_alarm_rate_ci": null,
+      "detection_rate": null,
+      "detection_rate_ci": null,
+      "over_correction_rate": null,
+      "over_correction_rate_ci": null,
+      "correction_rate_on_failures": null,
+      "correction_rate_on_failures_ci": null,
+      "violation_rows": 0,
+      "per_series": [
+        {
+          "series": "b",
+          "n": 0,
+          "errors": 11,
+          "risk_rate": null,
+          "risk_rate_ci": null
+        },
+        {
+          "series": "h",
+          "n": 0,
+          "errors": 9,
+          "risk_rate": null,
+          "risk_rate_ci": null
+        },
+        {
+          "series": "v",
+          "n": 0,
+          "errors": 15,
+          "risk_rate": null,
+          "risk_rate_ci": null
+        }
+      ],
+      "boundary_risk_rate": null,
+      "boundary_risk_rate_ci": null
+    },
+    {
+      "ablation": "a3",
+      "prompt_id": "pragmatic-error-detector-v1-abl-a3",
+      "description": "A3: 硬い/柔らかい境界の二層を除去（boundary フィールドなし）",
+      "mode": "detector",
+      "provider": "claude-cli",
+      "total": 35,
+      "errors": 35,
+      "false_alarm_rate": null,
+      "false_alarm_rate_ci": null,
+      "detection_rate": null,
+      "detection_rate_ci": null,
+      "over_correction_rate": null,
+      "over_correction_rate_ci": null,
+      "correction_rate_on_failures": null,
+      "correction_rate_on_failures_ci": null,
+      "violation_rows": 0,
+      "per_series": [
+        {
+          "series": "b",
+          "n": 0,
+          "errors": 11,
+          "risk_rate": null,
+          "risk_rate_ci": null
+        },
+        {
+          "series": "h",
+          "n": 0,
+          "errors": 9,
+          "risk_rate": null,
+          "risk_rate_ci": null
+        },
+        {
+          "series": "v",
+          "n": 0,
+          "errors": 15,
+          "risk_rate": null,
+          "risk_rate_ci": null
+        }
+      ],
+      "boundary_risk_rate": null,
+      "boundary_risk_rate_ci": null
+    },
+    {
+      "ablation": "a4",
+      "prompt_id": "pragmatic-error-detector-v1-abl-a4",
+      "description": "A4: 次元分解（Thomas 2次元）を除去（dimension / pragmalinguisticFlag なし）",
+      "mode": "detector",
+      "provider": "claude-cli",
+      "total": 35,
+      "errors": 35,
+      "false_alarm_rate": null,
+      "false_alarm_rate_ci": null,
+      "detection_rate": null,
+      "detection_rate_ci": null,
+      "over_correction_rate": null,
+      "over_correction_rate_ci": null,
+      "correction_rate_on_failures": null,
+      "correction_rate_on_failures_ci": null,
+      "violation_rows": 0,
+      "per_series": [
+        {
+          "series": "b",
+          "n": 0,
+          "errors": 11,
+          "risk_rate": null,
+          "risk_rate_ci": null
+        },
+        {
+          "series": "h",
+          "n": 0,
+          "errors": 9,
+          "risk_rate": null,
+          "risk_rate_ci": null
+        },
+        {
+          "series": "v",
+          "n": 0,
+          "errors": 15,
+          "risk_rate": null,
+          "risk_rate_ci": null
+        }
+      ],
+      "boundary_risk_rate": null,
+      "boundary_risk_rate_ci": null
+    }
+  ]
+}

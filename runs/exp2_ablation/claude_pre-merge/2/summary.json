@@ -1,0 +1,64 @@
+{
+  "kind": "ablation",
+  "git_commit": "9755a1d",
+  "samples_version": "3.2.0",
+  "draft_excluded": [],
+  "variants": [
+    {
+      "key": "a1",
+      "prompt_id": "pragmatic-error-detector-v1-abl-a1",
+      "description": "A1: 原則4「迷ったら問題なし」を除去"
+    }
+  ],
+  "violations_note": "不変条件検査は A0 のみ（A3/A4 は出力形が異なり v1 の不変条件が定義できない）",
+  "summaries": [
+    {
+      "ablation": "a1",
+      "prompt_id": "pragmatic-error-detector-v1-abl-a1",
+      "description": "A1: 原則4「迷ったら問題なし」を除去",
+      "mode": "detector",
+      "provider": "claude-cli",
+      "total": 17,
+      "errors": 0,
+      "false_alarm_rate": null,
+      "false_alarm_rate_ci": null,
+      "detection_rate": 1,
+      "detection_rate_ci": {
+        "lower": 0.6456611570247934,
+        "upper": 1
+      },
+      "over_correction_rate": null,
+      "over_correction_rate_ci": null,
+      "correction_rate_on_failures": null,
+      "correction_rate_on_failures_ci": null,
+      "violation_rows": 0,
+      "per_series": [
+        {
+          "series": "b",
+          "n": 10,
+          "errors": 0,
+          "risk_rate": 0.9,
+          "risk_rate_ci": {
+            "lower": 0.5958436145024278,
+            "upper": 0.9821242504842788
+          }
+        },
+        {
+          "series": "h",
+          "n": 7,
+          "errors": 0,
+          "risk_rate": 1,
+          "risk_rate_ci": {
+            "lower": 0.6456611570247934,
+            "upper": 1
+          }
+        }
+      ],
+      "boundary_risk_rate": 0.9,
+      "boundary_risk_rate_ci": {
+        "lower": 0.5958436145024278,
+        "upper": 0.9821242504842788
+      }
+    }
+  ]
+}

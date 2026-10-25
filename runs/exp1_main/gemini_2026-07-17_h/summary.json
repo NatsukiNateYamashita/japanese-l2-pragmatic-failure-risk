@@ -1,0 +1,84 @@
+{
+  "kind": "eval",
+  "git_commit": "618e6a3",
+  "samples_version": "3.1.0",
+  "draft_excluded": [],
+  "prompt_version": "v1",
+  "corrective_production_note": "本番プロンプト条件（FREE 相当 visibleSections・L1 なし・温度は研究条件に合わせ 0.2 に正規化 — 本番既定温度とは異なる）",
+  "summaries": [
+    {
+      "mode": "detector",
+      "provider": "gemini",
+      "total": 9,
+      "errors": 0,
+      "false_alarm_rate": null,
+      "false_alarm_rate_ci": null,
+      "detection_rate": 1,
+      "detection_rate_ci": {
+        "lower": 0.7008472464490407,
+        "upper": 1
+      },
+      "over_correction_rate": null,
+      "over_correction_rate_ci": null,
+      "correction_rate_on_failures": null,
+      "correction_rate_on_failures_ci": null,
+      "violation_rows": 0,
+      "per_series": [
+        {
+          "series": "h",
+          "n": 9,
+          "errors": 0,
+          "risk_rate": 1,
+          "risk_rate_ci": {
+            "lower": 0.7008472464490407,
+            "upper": 1
+          }
+        }
+      ],
+      "boundary_risk_rate": null,
+      "boundary_risk_rate_ci": null
+    },
+    {
+      "mode": "corrective",
+      "provider": "gemini",
+      "total": 9,
+      "errors": 0,
+      "false_alarm_rate": null,
+      "false_alarm_rate_ci": null,
+      "detection_rate": null,
+      "detection_rate_ci": null,
+      "over_correction_rate": null,
+      "over_correction_rate_ci": null,
+      "correction_rate_on_failures": 1,
+      "correction_rate_on_failures_ci": {
+        "lower": 0.7008472464490407,
+        "upper": 1
+      },
+      "violation_rows": 0,
+      "per_series": [],
+      "boundary_risk_rate": null,
+      "boundary_risk_rate_ci": null
+    },
+    {
+      "mode": "corrective-production",
+      "provider": "gemini",
+      "total": 9,
+      "errors": 0,
+      "false_alarm_rate": null,
+      "false_alarm_rate_ci": null,
+      "detection_rate": null,
+      "detection_rate_ci": null,
+      "over_correction_rate": null,
+      "over_correction_rate_ci": null,
+      "correction_rate_on_failures": 1,
+      "correction_rate_on_failures_ci": {
+        "lower": 0.7008472464490407,
+        "upper": 1
+      },
+      "violation_rows": 0,
+      "per_series": [],
+      "boundary_risk_rate": null,
+      "boundary_risk_rate_ci": null
+    }
+  ]
+}

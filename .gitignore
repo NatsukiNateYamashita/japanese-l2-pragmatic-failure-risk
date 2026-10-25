@@ -1,0 +1,5 @@
+__pycache__/
+.DS_Store
+# 未発表の論文のフォルダ名を含むので公開しない。管理者の手元にだけ置く
+import_log.md
+scripts/sources.json

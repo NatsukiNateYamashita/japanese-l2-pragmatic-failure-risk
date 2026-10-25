@@ -1,0 +1,40 @@
+{
+  "kind": "eval",
+  "git_commit": "b67dfd5",
+  "corrective_production_note": "本番プロンプト条件（FREE 相当 visibleSections・L1 なし・温度は研究条件に合わせ 0.2 に正規化 — 本番既定温度とは異なる）",
+  "summaries": [
+    {
+      "mode": "detector",
+      "provider": "gemini",
+      "total": 31,
+      "errors": 0,
+      "false_alarm_rate": 0,
+      "detection_rate": 1,
+      "over_correction_rate": null,
+      "correction_rate_on_failures": null,
+      "violation_rows": 0
+    },
+    {
+      "mode": "corrective",
+      "provider": "gemini",
+      "total": 31,
+      "errors": 0,
+      "false_alarm_rate": null,
+      "detection_rate": null,
+      "over_correction_rate": 1,
+      "correction_rate_on_failures": 1,
+      "violation_rows": 0
+    },
+    {
+      "mode": "corrective-production",
+      "provider": "gemini",
+      "total": 31,
+      "errors": 0,
+      "false_alarm_rate": 0.8666666666666667,
+      "detection_rate": null,
+      "over_correction_rate": 0.8666666666666667,
+      "correction_rate_on_failures": 1,
+      "violation_rows": 0
+    }
+  ]
+}

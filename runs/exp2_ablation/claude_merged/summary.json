@@ -1,0 +1,309 @@
+{
+  "kind": "merged-ablation",
+  "note": "ablation-2026-07-17T13-01-55-475Z の quota欠損122行（claude exited with 1）を再実行2ディレクトリで置換。dedupe=prompt_id×sample_id。正規欠損（内部再試行済みのパース失敗等）は置換しない規約。",
+  "base_dir": "ablation-2026-07-17T13-01-55-475Z",
+  "rerun_dirs": [
+    "ablation-2026-07-17T14-50-11-632Z",
+    "ablation-2026-07-17T15-05-21-706Z"
+  ],
+  "replaced_rows": 122,
+  "total_rows": 175,
+  "remaining_error_rows": 0,
+  "summaries": [
+    {
+      "prompt_id": "pragmatic-error-detector-v1",
+      "mode": "detector",
+      "provider": "claude-cli",
+      "total": 35,
+      "errors": 0,
+      "false_alarm_rate": 0.06666666666666667,
+      "false_alarm_rate_ci": {
+        "lower": 0.011866588606194856,
+        "upper": 0.2981707755242399
+      },
+      "detection_rate": 1,
+      "detection_rate_ci": {
+        "lower": 0.7224598312333834,
+        "upper": 1
+      },
+      "over_correction_rate": null,
+      "over_correction_rate_ci": null,
+      "correction_rate_on_failures": null,
+      "correction_rate_on_failures_ci": null,
+      "violation_rows": 0,
+      "per_series": [
+        {
+          "series": "b",
+          "n": 11,
+          "errors": 0,
+          "risk_rate": 0.9090909090909091,
+          "risk_rate_ci": {
+            "lower": 0.6226353745137962,
+            "upper": 0.9837682477371741
+          }
+        },
+        {
+          "series": "h",
+          "n": 9,
+          "errors": 0,
+          "risk_rate": 1,
+          "risk_rate_ci": {
+            "lower": 0.7008472464490407,
+            "upper": 1
+          }
+        },
+        {
+          "series": "v",
+          "n": 15,
+          "errors": 0,
+          "risk_rate": 0.06666666666666667,
+          "risk_rate_ci": {
+            "lower": 0.011866588606194856,
+            "upper": 0.2981707755242399
+          }
+        }
+      ],
+      "boundary_risk_rate": 0.9090909090909091,
+      "boundary_risk_rate_ci": {
+        "lower": 0.6226353745137962,
+        "upper": 0.9837682477371741
+      }
+    },
+    {
+      "prompt_id": "pragmatic-error-detector-v1-abl-a1",
+      "mode": "detector",
+      "provider": "claude-cli",
+      "total": 35,
+      "errors": 0,
+      "false_alarm_rate": 0.06666666666666667,
+      "false_alarm_rate_ci": {
+        "lower": 0.011866588606194856,
+        "upper": 0.2981707755242399
+      },
+      "detection_rate": 1,
+      "detection_rate_ci": {
+        "lower": 0.7224598312333834,
+        "upper": 1
+      },
+      "over_correction_rate": null,
+      "over_correction_rate_ci": null,
+      "correction_rate_on_failures": null,
+      "correction_rate_on_failures_ci": null,
+      "violation_rows": 0,
+      "per_series": [
+        {
+          "series": "b",
+          "n": 11,
+          "errors": 0,
+          "risk_rate": 0.9090909090909091,
+          "risk_rate_ci": {
+            "lower": 0.6226353745137962,
+            "upper": 0.9837682477371741
+          }
+        },
+        {
+          "series": "h",
+          "n": 9,
+          "errors": 0,
+          "risk_rate": 1,
+          "risk_rate_ci": {
+            "lower": 0.7008472464490407,
+            "upper": 1
+          }
+        },
+        {
+          "series": "v",
+          "n": 15,
+          "errors": 0,
+          "risk_rate": 0.06666666666666667,
+          "risk_rate_ci": {
+            "lower": 0.011866588606194856,
+            "upper": 0.2981707755242399
+          }
+        }
+      ],
+      "boundary_risk_rate": 0.9090909090909091,
+      "boundary_risk_rate_ci": {
+        "lower": 0.6226353745137962,
+        "upper": 0.9837682477371741
+      }
+    },
+    {
+      "prompt_id": "pragmatic-error-detector-v1-abl-a2",
+      "mode": "detector",
+      "provider": "claude-cli",
+      "total": 35,
+      "errors": 0,
+      "false_alarm_rate": 0.06666666666666667,
+      "false_alarm_rate_ci": {
+        "lower": 0.011866588606194856,
+        "upper": 0.2981707755242399
+      },
+      "detection_rate": 1,
+      "detection_rate_ci": {
+        "lower": 0.7224598312333834,
+        "upper": 1
+      },
+      "over_correction_rate": null,
+      "over_correction_rate_ci": null,
+      "correction_rate_on_failures": null,
+      "correction_rate_on_failures_ci": null,
+      "violation_rows": 0,
+      "per_series": [
+        {
+          "series": "b",
+          "n": 11,
+          "errors": 0,
+          "risk_rate": 0.9090909090909091,
+          "risk_rate_ci": {
+            "lower": 0.6226353745137962,
+            "upper": 0.9837682477371741
+          }
+        },
+        {
+          "series": "h",
+          "n": 9,
+          "errors": 0,
+          "risk_rate": 1,
+          "risk_rate_ci": {
+            "lower": 0.7008472464490407,
+            "upper": 1
+          }
+        },
+        {
+          "series": "v",
+          "n": 15,
+          "errors": 0,
+          "risk_rate": 0.06666666666666667,
+          "risk_rate_ci": {
+            "lower": 0.011866588606194856,
+            "upper": 0.2981707755242399
+          }
+        }
+      ],
+      "boundary_risk_rate": 0.9090909090909091,
+      "boundary_risk_rate_ci": {
+        "lower": 0.6226353745137962,
+        "upper": 0.9837682477371741
+      }
+    },
+    {
+      "prompt_id": "pragmatic-error-detector-v1-abl-a3",
+      "mode": "detector",
+      "provider": "claude-cli",
+      "total": 35,
+      "errors": 0,
+      "false_alarm_rate": 0,
+      "false_alarm_rate_ci": {
+        "lower": 0,
+        "upper": 0.20388926630434784
+      },
+      "detection_rate": 1,
+      "detection_rate_ci": {
+        "lower": 0.7224598312333834,
+        "upper": 1
+      },
+      "over_correction_rate": null,
+      "over_correction_rate_ci": null,
+      "correction_rate_on_failures": null,
+      "correction_rate_on_failures_ci": null,
+      "violation_rows": 0,
+      "per_series": [
+        {
+          "series": "b",
+          "n": 11,
+          "errors": 0,
+          "risk_rate": 0.8181818181818182,
+          "risk_rate_ci": {
+            "lower": 0.5230138624217553,
+            "upper": 0.9486333993289995
+          }
+        },
+        {
+          "series": "h",
+          "n": 9,
+          "errors": 0,
+          "risk_rate": 1,
+          "risk_rate_ci": {
+            "lower": 0.7008472464490407,
+            "upper": 1
+          }
+        },
+        {
+          "series": "v",
+          "n": 15,
+          "errors": 0,
+          "risk_rate": 0,
+          "risk_rate_ci": {
+            "lower": 0,
+            "upper": 0.20388926630434784
+          }
+        }
+      ],
+      "boundary_risk_rate": 0.8181818181818182,
+      "boundary_risk_rate_ci": {
+        "lower": 0.5230138624217553,
+        "upper": 0.9486333993289995
+      }
+    },
+    {
+      "prompt_id": "pragmatic-error-detector-v1-abl-a4",
+      "mode": "detector",
+      "provider": "claude-cli",
+      "total": 35,
+      "errors": 0,
+      "false_alarm_rate": 0.06666666666666667,
+      "false_alarm_rate_ci": {
+        "lower": 0.011866588606194856,
+        "upper": 0.2981707755242399
+      },
+      "detection_rate": 1,
+      "detection_rate_ci": {
+        "lower": 0.7224598312333834,
+        "upper": 1
+      },
+      "over_correction_rate": null,
+      "over_correction_rate_ci": null,
+      "correction_rate_on_failures": null,
+      "correction_rate_on_failures_ci": null,
+      "violation_rows": 0,
+      "per_series": [
+        {
+          "series": "b",
+          "n": 11,
+          "errors": 0,
+          "risk_rate": 0.8181818181818182,
+          "risk_rate_ci": {
+            "lower": 0.5230138624217553,
+            "upper": 0.9486333993289995
+          }
+        },
+        {
+          "series": "h",
+          "n": 9,
+          "errors": 0,
+          "risk_rate": 1,
+          "risk_rate_ci": {
+            "lower": 0.7008472464490407,
+            "upper": 1
+          }
+        },
+        {
+          "series": "v",
+          "n": 15,
+          "errors": 0,
+          "risk_rate": 0.06666666666666667,
+          "risk_rate_ci": {
+            "lower": 0.011866588606194856,
+            "upper": 0.2981707755242399
+          }
+        }
+      ],
+      "boundary_risk_rate": 0.8181818181818182,
+      "boundary_risk_rate_ci": {
+        "lower": 0.5230138624217553,
+        "upper": 0.9486333993289995
+      }
+    }
+  ]
+}

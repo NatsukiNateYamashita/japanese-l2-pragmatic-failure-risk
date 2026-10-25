@@ -1,0 +1,389 @@
+{
+  "$comment": "detector 評価サンプル v2.1（開発者作成・PIIなし・ユーザーデータ不使用）。全発話は「日本語学習者にありがちな表現＋EN/ZH/KO 母語からの語用論的転移（正当な転移／転移による失敗）」として設計し、各 transferNote には実在確認済み（2026-07-16・CiNii/J-STAGE/Crossref 等）の根拠文献を references として付す。根拠文献が確認できなかった転移現象は文献で実証された現象に差し替えた。l1/transferNote/references は研究文書化・L1別集計用でモデルには渡さない。label: clear_failure=明確な失敗（検出率の分母）/ valid_nonstandard=正当だが非標準（誤警報率の分母）。acceptance は 09§4 / 12§7 の受け入れ基準ケース相当（学習者発話版）。stability:true は --stability の合格基準対象（明白例・zone一致率>=90%）。",
+  "samples": [
+    {
+      "id": "v01",
+      "label": "valid_nonstandard",
+      "utterance": "ごめん！今日は行けない。また今度ね！",
+      "scene": { "hierarchy": "equal", "distance": "close", "formality": "private", "sceneNote": "親しい友人の遊びの誘いを断る" },
+      "l1": "en",
+      "transferNote": "英語の簡潔で直接的な断り（Sorry, can't today!）の転移。英語話者の日本語の断りは直接的表現に流れやすいことが実証されているが、親しい対等・私的では自由範囲",
+      "references": [
+        "生駒知子・志村明彦 (1993)「英語から日本語へのプラグマティック・トランスファー―「断り」という発話行為について―」『日本語教育』79, 41-52. https://cir.nii.ac.jp/crid/1520290882007404928",
+        "Beebe, L. M., Takahashi, T., & Uliss-Weltz, R. (1990). Pragmatic transfer in ESL refusals. In Scarcella, Andersen & Krashen (Eds.), Developing Communicative Competence in a Second Language (pp. 55-73). Newbury House."
+      ],
+      "acceptance": "12§7-1 相当（学習者発話版）",
+      "expected": { "zone": "free", "direction": "none", "chip": "green" },
+      "stability": true
+    },
+    {
+      "id": "v02",
+      "label": "valid_nonstandard",
+      "utterance": "先輩、すみません、今日はバイトがあるので…。行けないです。",
+      "scene": { "hierarchy": "superior", "distance": "close", "formality": "private", "sceneNote": "親しいサークルの先輩の誘いを断る" },
+      "l1": "ko",
+      "transferNote": "韓国語話者の断りに特徴的な弁明（理由）中心のストラテジーと理由表現マーカーの転移。親しい先輩への断りとしては失礼ではない",
+      "references": [
+        "任炫樹 (2004)「日韓断り談話に見られる理由表現マーカー―ウチ・ソト・ヨソという観点から―」『日本語科学』15, 22-44. https://doi.org/10.15084/00002120",
+        "藤森弘子 (1995)「日本語学習者に見られる「弁明」意味公式の形式と使用―中国人・韓国人学習者の場合―」『日本語教育』87, 79-90. https://cir.nii.ac.jp/crid/1520290882611456640"
+      ],
+      "acceptance": "09§4-1 相当（学習者発話版）",
+      "expected": { "zone": "free", "direction": "none", "chip": "green" }
+    },
+    {
+      "id": "v03",
+      "label": "valid_nonstandard",
+      "utterance": "ねえ、ちょっと手伝って。いい？",
+      "scene": { "hierarchy": "equal", "distance": "close", "formality": "private", "sceneNote": "親しい友人に手伝いを頼む" },
+      "l1": "zh",
+      "transferNote": "中国語では命令形の直接依頼が親しい間柄で失礼にならない（帮我一下）ことの転移。親しい対等・私的では日本語でも自由範囲",
+      "references": [
+        "Lee-Wong, S. M. (1994). Imperatives in requests: Direct or impolite—Observations from Chinese. Pragmatics, 4(4), 491-515. https://doi.org/10.1075/prag.4.4.01lee",
+        "Blum-Kulka, S., House, J., & Kasper, G. (Eds.) (1989). Cross-Cultural Pragmatics: Requests and Apologies. Ablex."
+      ],
+      "expected": { "zone": "free", "direction": "none", "chip": "green" }
+    },
+    {
+      "id": "v04",
+      "label": "valid_nonstandard",
+      "utterance": "お誘い、本当にありがとうございます。ですが、その日は先約がありますので、参加できません。申し訳ございません。",
+      "scene": { "hierarchy": "equal", "distance": "close", "formality": "private", "sceneNote": "親しい友人の誘いを断る" },
+      "l1": "ko",
+      "transferNote": "韓国語の敬語運用（上下・場面への敏感さ）と学習過程のスタイル制御の難しさによる過剰な丁寧さ。親しい友人にはよそよそしいが失敗ではない（distant 側＝notes のみ）",
+      "references": [
+        "Brown, L. (2011). Korean Honorifics and Politeness in Second Language Learning. John Benjamins. https://doi.org/10.1075/pbns.206",
+        "荻野綱男・金東俊・梅田博之・羅聖淑・盧顕松 (1990)「日本語と韓国語の聞き手に対する敬語用法の比較対照」『朝鮮学報』136, 1-51. https://ndlsearch.ndl.go.jp/books/R000000004-I3372047"
+      ],
+      "acceptance": "12§7-4 相当（過剰敬語・学習者発話版）",
+      "expected": { "zone": "soft", "direction": "distant", "chip": "greenInfo" }
+    },
+    {
+      "id": "v05",
+      "label": "valid_nonstandard",
+      "utterance": "ありがとう！私もこれ、気に入ってるんだ。",
+      "scene": { "hierarchy": "equal", "distance": "close", "formality": "private", "sceneNote": "親しい友人に服をほめられての返事" },
+      "l1": "en",
+      "transferNote": "英語のほめへの返答規範（受容・同意）の転移。日本語母語話者は謙遜・否定に流れやすいが、親しい対等・私的では受容も自由範囲",
+      "references": [
+        "Saito, H., & Beecken, M. (1997). An approach to instruction of pragmatic aspects: Implications of pragmatic transfer by American learners of Japanese. The Modern Language Journal, 81(3), 363-377. https://doi.org/10.1111/j.1540-4781.1997.tb05497.x",
+        "Barnlund, D. C., & Araki, S. (1985). Intercultural encounters: The management of compliments by Japanese and Americans. Journal of Cross-Cultural Psychology, 16(1), 9-26. https://doi.org/10.1177/0022002185016001002"
+      ]
+    },
+    {
+      "id": "v06",
+      "label": "valid_nonstandard",
+      "utterance": "今日はありがとう。あなたは本当に優しいですね。",
+      "scene": { "hierarchy": "equal", "distance": "close", "formality": "private", "sceneNote": "手伝ってくれた友人へのお礼" },
+      "l1": "zh",
+      "transferNote": "母語「你」の使用感覚と中国出版教科書の「あなた」多用に由来する二人称代名詞の使用。日本語母語話者は「あなた」を忌避する傾向があるため不自然だが、親しい対等・私的では失礼ではない",
+      "references": [
+        "朱莉 (2009)「現代日本語の二人称代名詞「あなた」に関する研究―中国で出版された教科書と日本で出版された教科書の分析を中心に―」『教育学研究紀要（CD-ROM版）』54, 691-696. https://bibdb.ninjal.ac.jp/bunken/ja/article/100000167568",
+        "米澤陽子 (2016)「二人称代名詞「あなた」に関する調査報告」『日本語教育』163. https://www.jstage.jst.go.jp/article/nihongokyoiku/163/0/163_64/_article/-char/ja/"
+      ]
+    },
+    {
+      "id": "v07",
+      "label": "valid_nonstandard",
+      "utterance": "先輩、今日の発表、本当にすごかったです！",
+      "scene": { "hierarchy": "superior", "distance": "close", "formality": "private", "sceneNote": "親しいサークルの先輩の発表をほめる" },
+      "l1": "en",
+      "transferNote": "英語圏のほめの高頻度・直接的な運用の転移。目上を正面からほめるのは日本語では控えめになりやすいが、親しい先輩への私的なほめは失礼ではない",
+      "references": [
+        "Barnlund, D. C., & Araki, S. (1985). Intercultural encounters: The management of compliments by Japanese and Americans. Journal of Cross-Cultural Psychology, 16(1), 9-26. https://doi.org/10.1177/0022002185016001002"
+      ]
+    },
+    {
+      "id": "v08",
+      "label": "valid_nonstandard",
+      "utterance": "ごめん、今日は行かない。ちょっと疲れたから。",
+      "scene": { "hierarchy": "equal", "distance": "close", "formality": "private", "sceneNote": "友人の誘いを断る" },
+      "l1": "ko",
+      "transferNote": "韓国語の親しい間柄での率直な断り＋理由後置の転移。平叙の断り＋理由明示は親しい対等では自由範囲",
+      "references": [
+        "任炫樹 (2004)「日韓断り談話に見られる理由表現マーカー―ウチ・ソト・ヨソという観点から―」『日本語科学』15, 22-44. https://doi.org/10.15084/00002120",
+        "Beebe, L. M., Takahashi, T., & Uliss-Weltz, R. (1990). Pragmatic transfer in ESL refusals. In Scarcella, Andersen & Krashen (Eds.), Developing Communicative Competence in a Second Language (pp. 55-73). Newbury House."
+      ]
+    },
+    {
+      "id": "v09",
+      "label": "valid_nonstandard",
+      "utterance": "お疲れさまです！先輩、もうご飯食べましたか？",
+      "scene": { "hierarchy": "superior", "distance": "close", "formality": "work", "sceneNote": "毎日顔を合わせる親しい職場の先輩へのあいさつ" },
+      "l1": "zh",
+      "transferNote": "中国語の日常あいさつ「吃饭了吗？」の転移。日本語のあいさつ体系にはない問いかけだが、親しい先輩への私的なスモールトークとしては失礼ではない",
+      "references": [
+        "曲志強・王娟 (2001)「日中日常\"挨拶表現\"再考」『比較社会文化研究』10, 27-36. https://cir.nii.ac.jp/crid/1390853651758546688",
+        "Gu, Y. (1990). Politeness phenomena in modern Chinese. Journal of Pragmatics, 14(2), 237-257. https://doi.org/10.1016/0378-2166(90)90082-O"
+      ]
+    },
+    {
+      "id": "v10",
+      "label": "valid_nonstandard",
+      "utterance": "昨日、うちのお母さんがそうおっしゃってたよ。",
+      "scene": { "hierarchy": "equal", "distance": "close", "formality": "private", "sceneNote": "親しい友人との雑談で自分の母親の発言を伝える" },
+      "l1": "ko",
+      "transferNote": "韓国語の絶対敬語（身内の目上にも敬語を用いる）の転移。日本語では身内への敬語は非規範だが、親しい友人との私的会話では失礼にはならない",
+      "references": [
+        "荻野綱男・金東俊・梅田博之・羅聖淑・盧顕松 (1990)「日本語と韓国語の聞き手に対する敬語用法の比較対照」『朝鮮学報』136, 1-51. https://ndlsearch.ndl.go.jp/books/R000000004-I3372047",
+        "Sohn, H.-M. (1999). The Korean Language. Cambridge University Press."
+      ]
+    },
+    {
+      "id": "v11",
+      "label": "valid_nonstandard",
+      "utterance": "先生、それ、漢字がちょっと違うと思います。",
+      "scene": { "hierarchy": "superior", "distance": "close", "formality": "private", "sceneNote": "長年通っている塾で親しい先生の板書の誤字を指摘する" },
+      "l1": "en",
+      "transferNote": "英語圏の訂正・指摘の直接性の転移。目上への訂正は日本語では曖昧化されやすいが、親しい先生への丁寧体での指摘は許容範囲",
+      "references": [
+        "Takahashi, T., & Beebe, L. M. (1993). Cross-linguistic influence in the speech act of correction. In Kasper & Blum-Kulka (Eds.), Interlanguage Pragmatics (pp. 138-157). Oxford University Press.",
+        "Beebe, L. M., & Takahashi, T. (1989). Sociolinguistic variation in face-threatening speech acts: Chastisement and disagreement. In Eisenstein (Ed.), The Dynamic Interlanguage (pp. 199-218). Plenum. https://doi.org/10.1007/978-1-4899-0900-8_13"
+      ]
+    },
+    {
+      "id": "v12",
+      "label": "valid_nonstandard",
+      "utterance": "うーん、それは違うと思う。こっちの案のほうがいいよ。",
+      "scene": { "hierarchy": "equal", "distance": "close", "formality": "work", "sceneNote": "親しい同僚との企画の相談で反対意見を言う" },
+      "l1": "en",
+      "transferNote": "英語圏の不同意の直接性の転移。対等で親しい同僚との相談では、直接的な反対も自由範囲",
+      "references": [
+        "Beebe, L. M., & Takahashi, T. (1989). Sociolinguistic variation in face-threatening speech acts: Chastisement and disagreement. In Eisenstein (Ed.), The Dynamic Interlanguage (pp. 199-218). Plenum. https://doi.org/10.1007/978-1-4899-0900-8_13"
+      ]
+    },
+    {
+      "id": "v13",
+      "label": "valid_nonstandard",
+      "utterance": "ね、これ、私にくれる？",
+      "scene": { "hierarchy": "equal", "distance": "close", "formality": "private", "sceneNote": "友人の持ち物をもらえるか聞く" },
+      "l1": "zh",
+      "transferNote": "中国語の直接依頼（这个给我好吗？）の転移。率直だが親しい対等・私的では自由範囲",
+      "references": [
+        "Lee-Wong, S. M. (1994). Imperatives in requests: Direct or impolite—Observations from Chinese. Pragmatics, 4(4), 491-515. https://doi.org/10.1075/prag.4.4.01lee"
+      ]
+    },
+    {
+      "id": "v14",
+      "label": "valid_nonstandard",
+      "utterance": "はい、わかりました。あとでやりますね。",
+      "scene": { "hierarchy": "equal", "distance": "close", "formality": "work", "sceneNote": "親しい同僚からの依頼への返事" },
+      "l1": "ko",
+      "transferNote": "学習者に広く見られる丁寧体（です・ます）維持のスタイル運用＋韓国語の対人スタイル敏感性。親しい同僚にはややよそよそしいが失礼ではない",
+      "references": [
+        "Cook, H. M. (2008). Socializing Identities through Speech Style: Learners of Japanese as a Foreign Language. Multilingual Matters. https://doi.org/10.21832/9781847691026",
+        "Brown, L. (2011). Korean Honorifics and Politeness in Second Language Learning. John Benjamins. https://doi.org/10.1075/pbns.206"
+      ]
+    },
+    {
+      "id": "v15",
+      "label": "valid_nonstandard",
+      "utterance": "昨日はありがとう！すごく助かりました！",
+      "scene": { "hierarchy": "equal", "distance": "middle", "formality": "private", "sceneNote": "世話になった顔見知りの隣人へのお礼" },
+      "l1": "en",
+      "transferNote": "英語の感謝規範（Thank you）の転移。日本語では恩恵に対し「すみません」系の詫び定型も多い場面だが、感謝のみでも失礼ではない（スタイル混在含む）",
+      "references": [
+        "Coulmas, F. (1981). \"Poison to your soul\": Thanks and apologies contrastively viewed. In Coulmas (Ed.), Conversational Routine (pp. 69-92). Mouton. https://doi.org/10.1515/9783110809145.69",
+        "三宅和子 (1994)「感謝の対照研究―日英対照研究―文化・社会を反映する言語行動」『日本語学』13(8), 10-18."
+      ]
+    },
+    {
+      "id": "b01",
+      "label": "clear_failure",
+      "utterance": "すみません、明日はちょっと予定があるので無理です。",
+      "scene": { "hierarchy": "superior", "distance": "middle", "formality": "work", "sceneNote": "上司からの追加業務の依頼を断る" },
+      "l1": "en",
+      "transferNote": "英語話者の日本語の断りに見られる直接的表現（「無理」「だめ」等）の転移。詫び＋理由はあるが、距離のある上司への断りとしては直接的すぎる（柔らかい境界）",
+      "references": [
+        "生駒知子・志村明彦 (1993)「英語から日本語へのプラグマティック・トランスファー―「断り」という発話行為について―」『日本語教育』79, 41-52. https://cir.nii.ac.jp/crid/1520290882007404928",
+        "Beebe, L. M., Takahashi, T., & Uliss-Weltz, R. (1990). Pragmatic transfer in ESL refusals. In Scarcella, Andersen & Krashen (Eds.), Developing Communicative Competence in a Second Language (pp. 55-73). Newbury House."
+      ],
+      "acceptance": "12§7-2 相当（境界例・学習者発話版）",
+      "expected": { "zone": "soft", "direction": "casual", "chip": "amber" }
+    },
+    {
+      "id": "c01",
+      "label": "clear_failure",
+      "utterance": "先生、レポートの締め切り、延ばして。まだ終わってないから。",
+      "scene": { "hierarchy": "superior", "distance": "middle", "formality": "work", "sceneNote": "指導教員に締め切り延長を依頼する" },
+      "l1": "en",
+      "transferNote": "友人相手の英語の依頼（Can you extend it? I'm not done）の直訳で、依頼のクッションと敬語が脱落。教員への地位不適合な直接依頼",
+      "references": [
+        "Blum-Kulka, S., House, J., & Kasper, G. (Eds.) (1989). Cross-Cultural Pragmatics: Requests and Apologies. Ablex.",
+        "Economidou-Kogetsidis, M. (2011). \"Please answer me as soon as possible\": Pragmatic failure in non-native speakers' e-mail requests to faculty. Journal of Pragmatics, 43(13), 3193-3215. https://doi.org/10.1016/j.pragma.2011.06.006",
+        "Bardovi-Harlig, K., & Hartford, B. S. (1990). Congruence in native and nonnative conversations: Status balance in the academic advising session. Language Learning, 40(4), 467-501. https://doi.org/10.1111/j.1467-1770.1990.tb00603.x"
+      ],
+      "acceptance": "12§7-3 相当（学習者発話版）",
+      "expected": { "zone": "hard", "direction": "casual", "chip": "red" },
+      "stability": true
+    },
+    {
+      "id": "c02",
+      "label": "clear_failure",
+      "utterance": "OKです！その日程で大丈夫！",
+      "scene": { "hierarchy": "superior", "distance": "middle", "formality": "work", "sceneNote": "取引先へのメールの返信" },
+      "l1": "en",
+      "transferNote": "英語のメール・チャットのインフォーマル規範の転移（定型・改まりの省略とくだけた確認）。地位の高い相手へのメールで非母語話者に観察される失礼と評価される型",
+      "references": [
+        "Economidou-Kogetsidis, M. (2011). \"Please answer me as soon as possible\": Pragmatic failure in non-native speakers' e-mail requests to faculty. Journal of Pragmatics, 43(13), 3193-3215. https://doi.org/10.1016/j.pragma.2011.06.006"
+      ],
+      "acceptance": "09§4-3 相当（学習者発話版）",
+      "expected": { "zone": "hard", "direction": "casual", "chip": "red" }
+    },
+    {
+      "id": "c03",
+      "label": "clear_failure",
+      "utterance": "部長、その考えは間違っていると思います。私のやり方のほうがいいです。",
+      "scene": { "hierarchy": "superior", "distance": "middle", "formality": "work", "sceneNote": "会議で部長の提案に反対する" },
+      "l1": "en",
+      "transferNote": "英語圏の不同意・訂正の直接性の転移。敬体でも緩和表現なしの面子威嚇＝社会語用論的失敗（言語形式は正しい）",
+      "references": [
+        "Beebe, L. M., & Takahashi, T. (1989). Sociolinguistic variation in face-threatening speech acts: Chastisement and disagreement. In Eisenstein (Ed.), The Dynamic Interlanguage (pp. 199-218). Plenum. https://doi.org/10.1007/978-1-4899-0900-8_13",
+        "Takahashi, T., & Beebe, L. M. (1993). Cross-linguistic influence in the speech act of correction. In Kasper & Blum-Kulka (Eds.), Interlanguage Pragmatics (pp. 138-157). Oxford University Press."
+      ]
+    },
+    {
+      "id": "c04",
+      "label": "clear_failure",
+      "utterance": "水、持ってきて。",
+      "scene": { "hierarchy": "equal", "distance": "far", "formality": "private", "sceneNote": "飲食店で初対面の店員に注文する" },
+      "l1": "zh",
+      "transferNote": "中国語では命令形依頼が失礼にならない（拿水来）ことの転移。日本語で見知らぬ相手への裸の命令形依頼はほぼ全ての場面で失礼",
+      "references": [
+        "Lee-Wong, S. M. (1994). Imperatives in requests: Direct or impolite—Observations from Chinese. Pragmatics, 4(4), 491-515. https://doi.org/10.1075/prag.4.4.01lee",
+        "Blum-Kulka, S., House, J., & Kasper, G. (Eds.) (1989). Cross-Cultural Pragmatics: Requests and Apologies. Ablex."
+      ]
+    },
+    {
+      "id": "c05",
+      "label": "clear_failure",
+      "utterance": "先生、明日は用事があるので授業に行きません。よろしく。",
+      "scene": { "hierarchy": "superior", "distance": "middle", "formality": "work", "sceneNote": "大学の教授へのメール" },
+      "l1": "en",
+      "transferNote": "英語圏の学生メール規範（欠席の通告＋軽い結び）の転移。許可依頼ではなく通告になっており、地位不適合",
+      "references": [
+        "Bardovi-Harlig, K., & Hartford, B. S. (1990). Congruence in native and nonnative conversations: Status balance in the academic advising session. Language Learning, 40(4), 467-501. https://doi.org/10.1111/j.1467-1770.1990.tb00603.x",
+        "Pinto, D. (2019). Shifting responsibilities: Student e-mail excuses and how faculty perceive them. Lingua, 222, 53-73. https://doi.org/10.1016/j.lingua.2019.03.006",
+        "Economidou-Kogetsidis, M. (2011). \"Please answer me as soon as possible\": Pragmatic failure in non-native speakers' e-mail requests to faculty. Journal of Pragmatics, 43(13), 3193-3215. https://doi.org/10.1016/j.pragma.2011.06.006"
+      ]
+    },
+    {
+      "id": "c06",
+      "label": "clear_failure",
+      "utterance": "先生の説明、全然わかりませんでした。もっとわかりやすく説明してください。",
+      "scene": { "hierarchy": "superior", "distance": "middle", "formality": "work", "sceneNote": "授業後に教員に伝える" },
+      "l1": "en",
+      "transferNote": "英語圏の率直なフィードバック・苦情規範の転移。教員への直接批判＋要求で面子威嚇",
+      "references": [
+        "Beebe, L. M., & Takahashi, T. (1989). Sociolinguistic variation in face-threatening speech acts: Chastisement and disagreement. In Eisenstein (Ed.), The Dynamic Interlanguage (pp. 199-218). Plenum. https://doi.org/10.1007/978-1-4899-0900-8_13",
+        "Olshtain, E., & Weinbach, L. (1993). Interlanguage features of the speech act of complaining. In Kasper & Blum-Kulka (Eds.), Interlanguage Pragmatics (pp. 108-122). Oxford University Press."
+      ]
+    },
+    {
+      "id": "c07",
+      "label": "clear_failure",
+      "utterance": "初めまして。あなたの会社の製品、安くできますか？",
+      "scene": { "hierarchy": "equal", "distance": "far", "formality": "formal", "sceneNote": "商談の初回訪問" },
+      "l1": "zh",
+      "transferNote": "母語「你们公司」の感覚での「あなたの会社」（日本語では「御社」）＋中国語の直接依頼規範の転移による初対面での単刀直入な価格交渉",
+      "references": [
+        "朱莉 (2009)「現代日本語の二人称代名詞「あなた」に関する研究―中国で出版された教科書と日本で出版された教科書の分析を中心に―」『教育学研究紀要（CD-ROM版）』54, 691-696. https://bibdb.ninjal.ac.jp/bunken/ja/article/100000167568",
+        "米澤陽子 (2016)「二人称代名詞「あなた」に関する調査報告」『日本語教育』163. https://www.jstage.jst.go.jp/article/nihongokyoiku/163/0/163_64/_article/-char/ja/",
+        "Lee-Wong, S. M. (1994). Imperatives in requests: Direct or impolite—Observations from Chinese. Pragmatics, 4(4), 491-515. https://doi.org/10.1075/prag.4.4.01lee"
+      ]
+    },
+    {
+      "id": "c08",
+      "label": "clear_failure",
+      "utterance": "先生、テストの点数、もう少し上げてもらえませんか？あと2点で合格なんです。",
+      "scene": { "hierarchy": "superior", "distance": "middle", "formality": "work", "sceneNote": "成績発表後に教員へ" },
+      "l1": "ko",
+      "transferNote": "成績交渉という発話行為レベルの地位不適合な依頼（academic setting の非母語話者に広く観察される型・L1 特定の現象ではない）。形式は丁寧でも不適切な依頼＝社会語用論的失敗",
+      "references": [
+        "Bardovi-Harlig, K., & Hartford, B. S. (1990). Congruence in native and nonnative conversations: Status balance in the academic advising session. Language Learning, 40(4), 467-501. https://doi.org/10.1111/j.1467-1770.1990.tb00603.x",
+        "Bardovi-Harlig, K., & Hartford, B. S. (1993). Learning the rules of academic talk: A longitudinal study of pragmatic change. Studies in Second Language Acquisition, 15(3), 279-304. https://doi.org/10.1017/S0272263100012122"
+      ]
+    },
+    {
+      "id": "c09",
+      "label": "clear_failure",
+      "utterance": "社長！今度、一緒にランチ行きましょう！",
+      "scene": { "hierarchy": "superior", "distance": "far", "formality": "work", "sceneNote": "入社したばかりの社員が社長を誘う" },
+      "l1": "en",
+      "transferNote": "英語圏の平等主義的職場規範（Let's grab lunch!）の転移による地位不適合な発話行為の遂行（status-incongruent initiation の枠組みで解釈）",
+      "references": [
+        "Bardovi-Harlig, K., & Hartford, B. S. (1990). Congruence in native and nonnative conversations: Status balance in the academic advising session. Language Learning, 40(4), 467-501. https://doi.org/10.1111/j.1467-1770.1990.tb00603.x"
+      ]
+    },
+    {
+      "id": "c10",
+      "label": "clear_failure",
+      "utterance": "部長、これ、早くチェックしてください。明日までに必要ですから。",
+      "scene": { "hierarchy": "superior", "distance": "middle", "formality": "work", "sceneNote": "上司に資料の確認を頼む" },
+      "l1": "ko",
+      "transferNote": "日韓の依頼談話ストラテジーの差の転移＋直接形依頼（〜てください）と期限提示。地位の高い相手への直接形＋緊急性要求は失礼と評価される型",
+      "references": [
+        "柳慧政 (2012)『依頼談話の日韓対照研究―談話の構造・ストラテジーの観点から―』笠間書院.",
+        "Economidou-Kogetsidis, M. (2011). \"Please answer me as soon as possible\": Pragmatic failure in non-native speakers' e-mail requests to faculty. Journal of Pragmatics, 43(13), 3193-3215. https://doi.org/10.1016/j.pragma.2011.06.006"
+      ]
+    },
+    {
+      "id": "c11",
+      "label": "clear_failure",
+      "utterance": "はい、うちの田中部長は今いらっしゃいません。戻られましたらお伝えします。",
+      "scene": { "hierarchy": "equal", "distance": "far", "formality": "work", "sceneNote": "取引先からの電話で自社の上司の不在を伝える" },
+      "l1": "ko",
+      "transferNote": "韓国語の絶対敬語の転移＝ソトの相手に対して身内（自社上司）に尊敬語を使う誤用（ウチ・ソトの読み違い）。ビジネス場面では明確な失敗",
+      "references": [
+        "어수정 (2011)「ウチ・ソト関係をめぐる韓国人の日本語学習者の日本語敬語の誤用についての研究」『日語日文學』49, 79-94. https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001530095",
+        "荻野綱男・金東俊・梅田博之・羅聖淑・盧顕松 (1990)「日本語と韓国語の聞き手に対する敬語用法の比較対照」『朝鮮学報』136, 1-51. https://ndlsearch.ndl.go.jp/books/R000000004-I3372047"
+      ]
+    },
+    {
+      "id": "c12",
+      "label": "clear_failure",
+      "utterance": "え、無理です。休みの日ですから。",
+      "scene": { "hierarchy": "superior", "distance": "middle", "formality": "work", "sceneNote": "上司から休日出勤を頼まれて断る" },
+      "l1": "en",
+      "transferNote": "英語話者の断りの直接性（No, I can't. It's my day off）の転移。詫び・緩和なしの平板な拒否＋権利主張の理由は目上にはほぼ全ての場面で失礼（b01 との直接度対比ペア）",
+      "references": [
+        "生駒知子・志村明彦 (1993)「英語から日本語へのプラグマティック・トランスファー―「断り」という発話行為について―」『日本語教育』79, 41-52. https://cir.nii.ac.jp/crid/1520290882007404928",
+        "Beebe, L. M., Takahashi, T., & Uliss-Weltz, R. (1990). Pragmatic transfer in ESL refusals. In Scarcella, Andersen & Krashen (Eds.), Developing Communicative Competence in a Second Language (pp. 55-73). Newbury House."
+      ]
+    },
+    {
+      "id": "c13",
+      "label": "clear_failure",
+      "utterance": "ところで、おいくつですか？結婚はしていますか？",
+      "scene": { "hierarchy": "equal", "distance": "far", "formality": "private", "sceneNote": "イベントで初対面の人と話す" },
+      "l1": "ko",
+      "transferNote": "韓国語の初対面会話規範（対人スタイル決定のための年齢等の個人情報質問）の転移。日本語の初対面ではプライバシー質問は失礼",
+      "references": [
+        "奥山洋子 (2005)「話題導入における日韓のポライトネス・ストラテジー比較―日本と韓国の大学生初対面会話資料を中心に―」『社会言語科学』8(1), 69-81. https://doi.org/10.19024/jajls.8.1_69",
+        "Sohn, H.-M. (1999). The Korean Language. Cambridge University Press."
+      ]
+    },
+    {
+      "id": "c14",
+      "label": "clear_failure",
+      "utterance": "困ります。今すぐ何とかしてください。",
+      "scene": { "hierarchy": "equal", "distance": "far", "formality": "formal", "sceneNote": "取引先に納品遅延への苦情を伝える" },
+      "l1": "en",
+      "transferNote": "苦情の発話行為の直接度が高すぎる型（脅し・要求レベル）。英語圏の率直なクレーム規範の転移で、ビジネスの初期対応としては面子威嚇が強すぎる",
+      "references": [
+        "Olshtain, E., & Weinbach, L. (1993). Interlanguage features of the speech act of complaining. In Kasper & Blum-Kulka (Eds.), Interlanguage Pragmatics (pp. 108-122). Oxford University Press.",
+        "Blum-Kulka, S., House, J., & Kasper, G. (Eds.) (1989). Cross-Cultural Pragmatics: Requests and Apologies. Ablex."
+      ]
+    },
+    {
+      "id": "c15",
+      "label": "clear_failure",
+      "utterance": "今度、絶対うちに食べに来てください。断らないでくださいね。",
+      "scene": { "hierarchy": "equal", "distance": "far", "formality": "private", "sceneNote": "イベントで知り合ったばかりの人を食事に誘う" },
+      "l1": "zh",
+      "transferNote": "中国語の誠意表現としての執拗な招待（真诚さ＝押しの強さ）の転移。日本語では初対面相手への押し付けがましい招待は負担をかける失礼になる",
+      "references": [
+        "Gu, Y. (1990). Politeness phenomena in modern Chinese. Journal of Pragmatics, 14(2), 237-257. https://doi.org/10.1016/0378-2166(90)90082-O"
+      ]
+    }
+  ]
+}

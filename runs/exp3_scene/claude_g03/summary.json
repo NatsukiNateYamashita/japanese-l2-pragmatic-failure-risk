@@ -1,0 +1,68 @@
+{
+  "kind": "probe2",
+  "prompt_id": "probe2-acceptability-endpoints-v1",
+  "git_commit": "9755a1d",
+  "samples_version": "3.2.0",
+  "scene_from": "g03",
+  "runs": 10,
+  "providers": [
+    "claude-cli"
+  ],
+  "gemini_temperature": 0.2,
+  "claude_temperature": null,
+  "concurrency": 1,
+  "per_sample": [
+    {
+      "provider": "claude-cli",
+      "sample_id": "b12",
+      "series": "b",
+      "scene_source": "g03",
+      "n_ratings": 10,
+      "errors": 0,
+      "mean_rating": 4.7,
+      "sd": 0.48304589153964794,
+      "min": 4,
+      "max": 5,
+      "range": 1,
+      "split": false
+    },
+    {
+      "provider": "claude-cli",
+      "sample_id": "b13",
+      "series": "b",
+      "scene_source": "g03",
+      "n_ratings": 10,
+      "errors": 0,
+      "mean_rating": 3.7,
+      "sd": 0.48304589153964794,
+      "min": 3,
+      "max": 4,
+      "range": 1,
+      "split": false
+    }
+  ],
+  "per_group": [
+    {
+      "provider": "claude-cli",
+      "series": "b",
+      "n_samples": 2,
+      "mean_sd": 0.48304589153964794,
+      "mean_sd_ci": {
+        "lower": 0.48304589153964794,
+        "upper": 0.48304589153964794,
+        "seed": 20260717,
+        "iterations": 2000
+      },
+      "mean_range": 1,
+      "split_rate": 0
+    }
+  ],
+  "formulas": {
+    "sd": "標本標準偏差（n-1）。同一 provider × sample の runs 回の rating に対して（欠損行は除外）",
+    "range": "max(rating) - min(rating)",
+    "split": "min(rating) <= 3 かつ max(rating) >= 5（同一入力で両側に割れた）",
+    "mean_sd": "per-sample SD の単純平均（provider × series 群。SD が定義できない n<2 のサンプルは除外）",
+    "mean_sd_ci": "per-sample SD 群に対する平均のパーセンタイル・ブートストラップ95%CI（mulberry32・seed/iterations は CI オブジェクトに記録）",
+    "split_rate": "split=true のサンプル数 / split が定義できたサンプル数（provider × series 群）"
+  }
+}
