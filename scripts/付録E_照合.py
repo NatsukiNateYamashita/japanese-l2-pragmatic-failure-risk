@@ -76,7 +76,7 @@ def report():
     not_included = [p for p in e1 if p not in included]
     lines += ["",
               f"- 表E-1 の実行のフォルダ {len(e1)}個のうち、このリポジトリに入れたのは {len(e1) - len(not_included)}個である。"
-              f"入れていない {len(not_included)}個は、論文1の実験1〜3で使わない実行である（付録E 表E-1 の「論文1での使い方」と「補足」の欄）。",
+              f"入れていない {len(not_included)}個は、論文1の実験1・実験2・追加の実験で使わない実行である（付録E 表E-1 の「論文1での使い方」と「補足」の欄）。",
               f"- 照合の結果：{'すべて一致' if ok else '不一致あり'}。"]
     return "\n".join(lines) + "\n", ok
 

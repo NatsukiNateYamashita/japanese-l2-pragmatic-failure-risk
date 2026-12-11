@@ -27,87 +27,87 @@
       "src": "評価結果_20260717_追加検証/results/2026-07-17T10-40-43-542Z"
     },
     {
-      "dest": "runs/exp2_ablation/gemini",
+      "dest": "runs/supp_ablation/gemini",
       "src": "評価結果_20260717_追加検証/results/ablation-2026-07-17T09-32-28-840Z"
     },
     {
-      "dest": "runs/exp2_ablation/claude_merged",
+      "dest": "runs/supp_ablation/claude_merged",
       "src": "評価結果_20260717_追加検証/merged/ablation-claude-merged"
     },
     {
-      "dest": "runs/exp2_ablation/claude_pre-merge/1",
+      "dest": "runs/supp_ablation/claude_pre-merge/1",
       "src": "評価結果_20260717_追加検証/results/ablation-2026-07-17T13-01-55-475Z"
     },
     {
-      "dest": "runs/exp2_ablation/claude_pre-merge/2",
+      "dest": "runs/supp_ablation/claude_pre-merge/2",
       "src": "評価結果_20260717_追加検証/results/ablation-2026-07-17T14-50-11-632Z"
     },
     {
-      "dest": "runs/exp2_ablation/claude_pre-merge/3",
+      "dest": "runs/supp_ablation/claude_pre-merge/3",
       "src": "評価結果_20260717_追加検証/results/ablation-2026-07-17T15-05-21-706Z"
     },
     {
-      "dest": "runs/exp3_scene/gemini_g01",
+      "dest": "runs/exp2_scene/gemini_g01",
       "src": "評価結果_20260717_追加検証/results/probe2-2026-07-17T10-20-18-211Z"
     },
     {
-      "dest": "runs/exp3_scene/gemini_g02",
+      "dest": "runs/exp2_scene/gemini_g02",
       "src": "評価結果_20260717_追加検証/results/probe2-2026-07-17T10-20-44-508Z"
     },
     {
-      "dest": "runs/exp3_scene/gemini_g03",
+      "dest": "runs/exp2_scene/gemini_g03",
       "src": "評価結果_20260717_追加検証/results/probe2-2026-07-17T10-21-12-974Z"
     },
     {
-      "dest": "runs/exp3_scene/gemini_g04",
+      "dest": "runs/exp2_scene/gemini_g04",
       "src": "評価結果_20260717_追加検証/results/probe2-2026-07-17T10-21-40-913Z"
     },
     {
-      "dest": "runs/exp3_scene/gemini_g05",
+      "dest": "runs/exp2_scene/gemini_g05",
       "src": "評価結果_20260717_追加検証/results/probe2-2026-07-17T10-22-07-191Z"
     },
     {
-      "dest": "runs/exp3_scene/gemini_g06",
+      "dest": "runs/exp2_scene/gemini_g06",
       "src": "評価結果_20260717_追加検証/results/probe2-2026-07-17T10-22-32-678Z"
     },
     {
-      "dest": "runs/exp3_scene/gemini_g07",
+      "dest": "runs/exp2_scene/gemini_g07",
       "src": "評価結果_20260717_追加検証/results/probe2-2026-07-17T10-22-59-865Z"
     },
     {
-      "dest": "runs/exp3_scene/gemini_g08",
+      "dest": "runs/exp2_scene/gemini_g08",
       "src": "評価結果_20260717_追加検証/results/probe2-2026-07-17T10-23-27-522Z"
     },
     {
-      "dest": "runs/exp3_scene/claude_g01",
+      "dest": "runs/exp2_scene/claude_g01",
       "src": "評価結果_20260717_追加検証/results/probe2-2026-07-17T12-09-48-804Z"
     },
     {
-      "dest": "runs/exp3_scene/claude_g02",
+      "dest": "runs/exp2_scene/claude_g02",
       "src": "評価結果_20260717_追加検証/results/probe2-2026-07-17T12-13-18-964Z"
     },
     {
-      "dest": "runs/exp3_scene/claude_g03",
+      "dest": "runs/exp2_scene/claude_g03",
       "src": "評価結果_20260717_追加検証/results/probe2-2026-07-17T12-17-55-235Z"
     },
     {
-      "dest": "runs/exp3_scene/claude_g04",
+      "dest": "runs/exp2_scene/claude_g04",
       "src": "評価結果_20260717_追加検証/results/probe2-2026-07-17T12-20-26-195Z"
     },
     {
-      "dest": "runs/exp3_scene/claude_g05",
+      "dest": "runs/exp2_scene/claude_g05",
       "src": "評価結果_20260717_追加検証/results/probe2-2026-07-17T12-24-48-531Z"
     },
     {
-      "dest": "runs/exp3_scene/claude_g06",
+      "dest": "runs/exp2_scene/claude_g06",
       "src": "評価結果_20260717_追加検証/results/probe2-2026-07-17T12-30-05-138Z"
     },
     {
-      "dest": "runs/exp3_scene/claude_g07",
+      "dest": "runs/exp2_scene/claude_g07",
       "src": "評価結果_20260717_追加検証/results/probe2-2026-07-17T12-35-26-431Z"
     },
     {
-      "dest": "runs/exp3_scene/claude_g08",
+      "dest": "runs/exp2_scene/claude_g08",
       "src": "評価結果_20260717_追加検証/results/probe2-2026-07-17T12-37-59-537Z"
     }
   ],

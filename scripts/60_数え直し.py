@@ -161,11 +161,11 @@ by = {s["id"]: s for s in smp}
 refs = sum(bool(by[i].get("references")) for i in rows40)
 rec("表A-8", "40件すべてに、もとにした文献がある", "40/40", f"{refs}/40")
 n_abl = len({r["sample_id"] for r in abl["gemini"] if r["prompt_id"] == "pragmatic-error-detector-v1"})
-rec("表2-1", "実験2の発話の数", "35", n_abl)
+rec("表S-1", "追加の実験の発話の数", "35", n_abl)
 l1 = Counter(by[i].get("l1") for i in rows40)
 rec("表A-6", "想定した母語の種類", "en・ko・zh（英語・韓国語・中国語）", "・".join(sorted(k for k in l1 if k)) + "（英語・韓国語・中国語）")
 
-# ---------- 実験2 ----------
+# ---------- 追加の実験 ----------
 def mcnemar(b, c):
     n = b + c
     if n == 0: return 1.0
@@ -181,21 +181,21 @@ for m in MODELS:
         rs = abl_rows(m, cond)
         fa = sorted(i for i, r in rs.items() if m43.series(i) == "v" and r["verdict"] == "risk")
         e = exp22[m][cond]
-        rec("表2-2", f"{NAME[m]}・{cond.upper()}：失敗していない15件のうち失敗と判定", f"{e[0]} {e[1]}", f"{len(fa)}/15 {'・'.join(fa) or 'なし'}")
+        rec("表S-2", f"{NAME[m]}・{cond.upper()}：失敗していない15件のうち失敗と判定", f"{e[0]} {e[1]}", f"{len(fa)}/15 {'・'.join(fa) or 'なし'}")
         fl = [r for i, r in rs.items() if i == "b01" or m43.series(i) == "h"]
-        rec("表2-2", f"{NAME[m]}・{cond.upper()}：失敗10件のうち失敗と判定", "10/10", f"{sum(r['verdict']=='risk' for r in fl)}/{len(fl)}")
+        rec("表S-2", f"{NAME[m]}・{cond.upper()}：失敗10件のうち失敗と判定", "10/10", f"{sum(r['verdict']=='risk' for r in fl)}/{len(fl)}")
         if cond != "a0":
             b = sum(a0[i]["verdict"] == "ok" and rs[i]["verdict"] == "risk" for i in a0 if m43.series(i) == "v")
             c = sum(a0[i]["verdict"] == "risk" and rs[i]["verdict"] == "ok" for i in a0 if m43.series(i) == "v")
             e = exp23[m][cond]
-            rec("表2-3", f"{NAME[m]}・A0と{cond.upper()}：判定が変わった発話・p", f"{e[0]}・{e[1]}", f"{b + c}/15・{mcnemar(b, c):.2f}")
+            rec("表S-3", f"{NAME[m]}・A0と{cond.upper()}：判定が変わった発話・p", f"{e[0]}・{e[1]}", f"{b + c}/15・{mcnemar(b, c):.2f}")
 # A3 で変わった3件の向き（丁寧すぎる側）
 g_a3 = abl_rows("gemini", "a3"); g_a0 = abl_rows("gemini", "a0")
 dirs = {i: g_a3[i].get("direction") for i in ("v04", "v06", "v10")}
-rec("表2-4", "gemini-2.5-flash A3 で失敗になった3件の向き", "v04=distant・v06=distant・v10=distant", "・".join(f"{i}={d}" for i, d in dirs.items()))
-rec("表2-4", "gemini-2.5-flash A0 での3件の返答", "v04 問題なし（補足情報つき）・v06 問題なし・v10 問題なし（補足情報つき）", "・".join(f"{i} {m43.response_class(g_a0[i])}" for i in ("v04", "v06", "v10")))
+rec("表S-4", "gemini-2.5-flash A3 で失敗になった3件の向き", "v04=distant・v06=distant・v10=distant", "・".join(f"{i}={d}" for i, d in dirs.items()))
+rec("表S-4", "gemini-2.5-flash A0 での3件の返答", "v04 問題なし（補足情報つき）・v06 問題なし・v10 問題なし（補足情報つき）", "・".join(f"{i} {m43.response_class(g_a0[i])}" for i in ("v04", "v06", "v10")))
 
-# ---------- 実験3 ----------
+# ---------- 実験2 ----------
 pdata = defaultdict(list)
 for folder in m43.PROBE2:  # 公開用の変更：元は results/probe2-* を名前の順に読んでいた
     s = json.load(open(Path(folder) / "summary.json", encoding="utf-8"))
@@ -211,20 +211,20 @@ for m in MODELS:
     for sid in ("b12", "b13", "b14", "b15"):
         gs = sorted(g for (mo, s, g) in pdata if mo == m and s == sid)
         means = [statistics.mean(pdata[(m, sid, g)]) for g in gs]
-        rec("表3-2", f"{NAME[m]}・{sid}：評定の平均（詳しさ1〜4）", exp32[(m, sid)], "・".join(f"{x:.1f}" for x in means))
-        rec("表3-2", f"{NAME[m]}・{sid}：最小〜最大", expmm[(m, sid)], "・".join(f"{min(pdata[(m, sid, g)])}〜{max(pdata[(m, sid, g)])}" for g in gs))
-        rec("表3-2", f"{NAME[m]}・{sid}：回数", "10・10・10・10", "・".join(str(len(pdata[(m, sid, g)])) for g in gs))
+        rec("表2-2", f"{NAME[m]}・{sid}：評定の平均（詳しさ1〜4）", exp32[(m, sid)], "・".join(f"{x:.1f}" for x in means))
+        rec("表2-2", f"{NAME[m]}・{sid}：最小〜最大", expmm[(m, sid)], "・".join(f"{min(pdata[(m, sid, g)])}〜{max(pdata[(m, sid, g)])}" for g in gs))
+        rec("表2-2", f"{NAME[m]}・{sid}：回数", "10・10・10・10", "・".join(str(len(pdata[(m, sid, g)])) for g in gs))
         d = [b - a for a, b in zip(means, means[1:])]
         if all(abs(x) < 1e-9 for x in d): sh = "変化なし"
         elif all(x <= 1e-9 for x in d): sh = "上がる段がなく、下がった"; strict += all(x < -1e-9 for x in d)
         elif all(x >= -1e-9 for x in d): sh = "上がり続ける"
         else: sh = "上がる段と下がる段がある"
         shapes[sh] += 1; differ14 += abs(means[-1] - means[0]) > 1e-9
-rec("表3-3", "動き方（下がった・変化なし・上がる段と下がる段・上がり続ける）", "5/8・1/8・2/8・0/8",
+rec("表2-3", "動き方（下がった・変化なし・上がる段と下がる段・上がり続ける）", "5/8・1/8・2/8・0/8",
     f"{shapes['上がる段がなく、下がった']}/8・{shapes['変化なし']}/8・{shapes['上がる段と下がる段がある']}/8・{shapes['上がり続ける']}/8")
-rec("表3-3", "詳しさ1と4の平均が違う系列", "7/8", f"{differ14}/8")
-rec("表3-3", "どの段でも下がった系列", "1/8", f"{strict}/8")
-rec("表3-1", "実験3の実行の数（場面 g01〜g08×2モデル）", "16", len({(m, g) for (m, s, g) in pdata}))
+rec("表2-3", "詳しさ1と4の平均が違う系列", "7/8", f"{differ14}/8")
+rec("表2-3", "どの段でも下がった系列", "1/8", f"{strict}/8")
+rec("表2-1", "実験2の実行の数（場面 g01〜g08×2モデル）", "16", len({(m, g) for (m, s, g) in pdata}))
 
 # ---------- 引用の照合 ----------
 texts = []

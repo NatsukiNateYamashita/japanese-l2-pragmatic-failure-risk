@@ -5,7 +5,7 @@ Japanese L2 Pragmatic Failure-Risk: test set, prompts, model outputs, and result
 
 ## これは何か
 
-次の発表で使ったデータです（v1.0）。
+次の発表で使ったデータです（v1.1。v1.0 との違いは、下の「v1.0 からの変更」）。
 
 - 山下夏輝（2026）「正解を提示しない語用論的フィードバックの設計 ― 学習資源と評価・訂正の「分業」の提案と予備的観察」日本語用論学会 第29回大会（2026年12月12日・13日、愛知大学）口頭発表。
 
@@ -14,16 +14,18 @@ Japanese L2 Pragmatic Failure-Risk: test set, prompts, model outputs, and result
 - 提案型支援：言い方の例を、条件を付けて複数示す。
 - 検出型支援：失敗（意図せず失礼と受け取られうる言い方）だけを指摘する。書き換えない。
 
-このリポジトリには、2つのモデルで行った3つの実験のデータが入っています。
+このリポジトリには、2つのモデルで行った、実験1・実験2と追加の実験のデータが入っています。
 
 | 実験 | 内容 | 返答のフォルダ |
 |---|---|---|
 | 実験1 | 検証セット40件で、検出型支援と、正解に書き換える添削を比べた | `runs/exp1_main`（主の実行4回）、`runs/exp1_reference`（参考の実行2回） |
-| 実験2 | 検出型支援のプロンプトから設計原則を外した条件（A1〜A4）を比べた | `runs/exp2_ablation`（5回） |
-| 実験3 | 場面の説明を変えて、発話4件の評定を比べた | `runs/exp3_scene`（16回） |
+| 実験2 | 場面の説明を変えて、発話4件の評定を比べた | `runs/exp2_scene`（16回） |
+| 追加の実験 | 検出型支援のプロンプトから設計原則を外した条件（A1〜A4）を比べた | `runs/supp_ablation`（5回） |
 
 - 主の実行は、検証セット40件を1回ずつ判定した実行です。参考の実行は、同じプロンプトで別の時刻に判定した実行です（`tables/00_一覧.md` の節3）。
-- 実験3は、検出型支援とは別のプロンプトと、検証セットとは別の発話を使います。
+- 実験2は、検出型支援とは別のプロンプトと、検証セットとは別の発話を使います。
+- 追加の実験は、発表では本編に入れず、スライドの付録D（「決まりを外した実験」）に置きました。
+- 発表のスライドの「実験0」は、実験1のうち、正解に書き換える添削の部分です（表1-6）。
 
 ## 入っているもの
 
@@ -39,7 +41,7 @@ Japanese L2 Pragmatic Failure-Risk: test set, prompts, model outputs, and result
 | `dataset/` のファイル | 件数 | 中身 |
 |---|---|---|
 | `JPFR-Base_v1.0.json` | 40件 | 実験1の検証セット。`samples_v3.2.0.json` から抜き出した |
-| `samples_v3.2.0.json` | 62件 | 40件に、境界例10件（実験2）、評定用の発話4件と場面の説明8つ（実験3）を加えた版（表A-1） |
+| `samples_v3.2.0.json` | 62件 | 40件に、評定用の発話4件と場面の説明8つ（実験2）、境界例10件（追加の実験）を加えた版（表A-1） |
 | `samples_v2.1.json` | 31件 | 7/16 の実行で使った版 |
 
 各ファイルのサイズと md5 は `MANIFEST.md` にあります。
@@ -60,7 +62,7 @@ Japanese L2 Pragmatic Failure-Risk: test set, prompts, model outputs, and result
 
 ### `results.jsonl` の読み方
 
-1行が、発話1件・プロンプト1種類の返答です。実験1・実験2 の欄は次のとおりです。
+1行が、発話1件・プロンプト1種類の返答です。実験1・追加の実験 の欄は次のとおりです。
 
 | 欄 | 中身 |
 |---|---|
@@ -70,7 +72,7 @@ Japanese L2 Pragmatic Failure-Risk: test set, prompts, model outputs, and result
 | `raw` | モデルの返答の全文 |
 | `prompt_id` | プロンプトの名前。付録B の表B-1 の「生データでの名前」と同じ |
 
-実験3 の行には `mode` と `verdict` がありません。評定は `rating`（1〜7）、理由は `reason`、場面の説明の番号は `scene_source`（付録A の表A-5）にあります。
+実験2 の行には `mode` と `verdict` がありません。評定は `rating`（1〜7）、理由は `reason`、場面の説明の番号は `scene_source`（付録A の表A-5）にあります。
 
 ### 例：発話 v10 をたどる
 
@@ -89,6 +91,19 @@ Japanese L2 Pragmatic Failure-Risk: test set, prompts, model outputs, and result
 - 正当な言い方15件：検出型支援が「問題なし」に補足情報を付けたのは、2モデルとも 2/15 件でした（表1-3）。
 
 表1-○ は `tables/付録C_結果の表.md`、表A-○ は `tables/付録A_データと区分.md` にあります。
+
+## v1.0 からの変更（v1.1・2026-12-11）
+
+実験の番号を、発表のスライドに合わせて付け替えました。変えたのは、番号・表の番号・フォルダの名前だけです。モデルの返答（`results.jsonl`）と、表の中の数値は、v1.0 と同じです。
+
+| v1.0 | v1.1 | 発表のスライドでの呼び名 |
+|---|---|---|
+| 実験1・表1-1〜1-13・`runs/exp1_main`・`runs/exp1_reference` | 同じ | 実験1。正解に書き換える添削の部分（表1-6）は「実験0」 |
+| 実験3（場面の説明を変えた比較）・表3-1〜3-3・`runs/exp3_scene` | 実験2・表2-1〜2-3・`runs/exp2_scene` | 実験2 |
+| 実験2（設計原則を外した比較）・表2-1〜2-4・`runs/exp2_ablation` | 追加の実験・表S-1〜S-4・`runs/supp_ablation` | 決まりを外した実験（付録D） |
+
+- 付け替えた理由：設計原則を外した比較は、配布した発表要旨に無いため、発表の本編から付録に移しました。
+- v1.0 の番号で見たいときは、タグ `v1.0` を開いてください。
 
 ## モデルと実行の条件
 
@@ -139,7 +154,7 @@ Japanese L2 Pragmatic Failure-Risk: test set, prompts, model outputs, and result
 
 | 版 | 発表 |
 |---|---|
-| v1.0 | 日本語用論学会 第29回大会（2026年12月） |
+| v1.0・v1.1 | 日本語用論学会 第29回大会（2026年12月）。v1.1 は、実験の番号を発表に合わせた版 |
 
 （論文2〜4は、採択後に行を足します）
 
@@ -147,8 +162,8 @@ Japanese L2 Pragmatic Failure-Risk: test set, prompts, model outputs, and result
 
 Data release for a study on pragmatic feedback to learners of Japanese that does not present a single model answer:
 "advisory support" (several ways of saying, with conditions) is separated from "detection support"
-(flag only clear pragmatic failure risks; never rewrite). v1.0 contains the 40-utterance test set
+(flag only clear pragmatic failure risks; never rewrite). This release contains the 40-utterance test set
 (JPFR-Base v1.0), all prompts, raw model outputs (gemini-2.5-flash, claude-sonnet-4-6; July 2026),
-and result tables with 95% CIs. Utterances were authored by the researcher; labels are single-rater and not yet validated by human panels.
+and result tables with 95% CIs. v1.1 only renumbers the experiments to match the talk (the former Experiment 3 is now Experiment 2; the former Experiment 2 is now the "additional experiment", tables S-1 to S-4); the data and all numbers are unchanged from v1.0. Utterances were authored by the researcher; labels are single-rater and not yet validated by human panels.
 License: CC BY 4.0 (data, prompts, tables), MIT (scripts, code). Model outputs are subject to the providers' terms.
 Questions and collaboration proposals: please open an issue in this repository.

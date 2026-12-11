@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "このデータを使うときは、次のとおり引用してください。If you use this data, please cite it as below."
 type: dataset
 title: "Japanese L2 Pragmatic Failure-Risk: test set, prompts, model outputs, and result tables"
-version: "1.0"
-date-released: 2026-12-07
+version: "1.1"
+date-released: 2026-12-11
 authors:
   - family-names: Yamashita
     given-names: Natsuki

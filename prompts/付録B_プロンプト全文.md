@@ -14,15 +14,15 @@
 
 | 番号 | 名前 | 生データでの名前（prompt_id） | 使う実験 | 出どころ | 記録か再構成か |
 |---|---|---|---|---|---|
-| B-2 | 検出型支援 | pragmatic-error-detector-v1 | 実験1。実験2の基準条件（A0） | `評価結果_20260716_v1ベースライン/プロンプト全文_v01_c01.md` | 記録 |
+| B-2 | 検出型支援 | pragmatic-error-detector-v1 | 実験1。追加の実験の基準条件（A0） | `評価結果_20260716_v1ベースライン/プロンプト全文_v01_c01.md` | 記録 |
 | B-3 | 正解に書き換える添削（本番の添削プロンプト） | corrective-production-v1 | 実験1 | `評価結果_20260716_v1ベースライン/プロンプト全文_v01_c01.md` | 記録 |
 | B-4 | 正解に書き換える添削（設計仕様の添削プロンプト） | corrective-simple-08s1-v1 | 実験1 | `評価結果_20260716_v1ベースライン/プロンプト全文_v01_c01.md` | 記録 |
-| B-5 | 設計原則を外した条件 A1 | pragmatic-error-detector-v1-abl-a1 | 実験2 | webapp のコミット 9755a1d の `scripts/detector-eval/ablation.ts` | 再構成 |
-| B-6 | 設計原則を外した条件 A2 | pragmatic-error-detector-v1-abl-a2 | 実験2 | webapp のコミット 9755a1d の `scripts/detector-eval/ablation.ts` | 再構成 |
-| B-7 | 設計原則を外した条件 A3 | pragmatic-error-detector-v1-abl-a3 | 実験2 | webapp のコミット 9755a1d の `scripts/detector-eval/ablation.ts` | 再構成 |
-| B-8 | 設計原則を外した条件 A4 | pragmatic-error-detector-v1-abl-a4 | 実験2 | webapp のコミット 9755a1d の `scripts/detector-eval/ablation.ts` | 再構成 |
-| B-9 | 評定 | probe2-acceptability-endpoints-v1 | 実験3 | webapp のコミット 9755a1d の `scripts/detector-eval/probe2.ts` | 再構成 |
-| B-10 | claude-sonnet-4-6 用のシステムプロンプト | なし | 実験1〜3 | `評価結果_20260716_v1ベースライン/プロンプト全文_v01_c01.md` | 記録 |
+| B-5 | 設計原則を外した条件 A1 | pragmatic-error-detector-v1-abl-a1 | 追加の実験 | webapp のコミット 9755a1d の `scripts/detector-eval/ablation.ts` | 再構成 |
+| B-6 | 設計原則を外した条件 A2 | pragmatic-error-detector-v1-abl-a2 | 追加の実験 | webapp のコミット 9755a1d の `scripts/detector-eval/ablation.ts` | 再構成 |
+| B-7 | 設計原則を外した条件 A3 | pragmatic-error-detector-v1-abl-a3 | 追加の実験 | webapp のコミット 9755a1d の `scripts/detector-eval/ablation.ts` | 再構成 |
+| B-8 | 設計原則を外した条件 A4 | pragmatic-error-detector-v1-abl-a4 | 追加の実験 | webapp のコミット 9755a1d の `scripts/detector-eval/ablation.ts` | 再構成 |
+| B-9 | 評定 | probe2-acceptability-endpoints-v1 | 実験2 | webapp のコミット 9755a1d の `scripts/detector-eval/probe2.ts` | 再構成 |
+| B-10 | claude-sonnet-4-6 用のシステムプロンプト | なし | 実験1・実験2・追加の実験 | `評価結果_20260716_v1ベースライン/プロンプト全文_v01_c01.md` | 記録 |
 
 - 検出型支援と、本番の添削プロンプトの冒頭の2行（「重要: …」）は、利用者の入力を指示として扱わせないための注意文である。設計仕様の添削プロンプトと、評定のプロンプトには付かない。
 - 記録の3種類は、7/16 の実行（コミット b67dfd5）のときの文字列である。7/17 の実行（コミット 618e6a3・9755a1d）でも、検出型支援の文は同じである（`付録F_検査の記録.md`）。

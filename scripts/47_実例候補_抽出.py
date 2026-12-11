@@ -25,8 +25,8 @@ PATHS = {
     f"{A}/results/2026-07-17T10-23-58-248Z": "runs/exp1_main/claude_2026-07-17_h",
     f"{A}/results/2026-07-17T09-06-04-841Z": "runs/exp1_reference/gemini_2026-07-17_rerun",
     f"{A}/results/2026-07-17T10-40-43-542Z": "runs/exp1_reference/claude_2026-07-17_rerun",
-    f"{A}/results/ablation-2026-07-17T09-32-28-840Z": "runs/exp2_ablation/gemini",
-    f"{A}/merged/ablation-claude-merged": "runs/exp2_ablation/claude_merged",
+    f"{A}/results/ablation-2026-07-17T09-32-28-840Z": "runs/supp_ablation/gemini",
+    f"{A}/merged/ablation-claude-merged": "runs/supp_ablation/claude_merged",
     f"{A}/samples_v3.2.0.json": "dataset/samples_v3.2.0.json",
 }
 ORIG = {ROOT / v: k for k, v in PATHS.items()}
