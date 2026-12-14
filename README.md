@@ -5,7 +5,7 @@ Japanese L2 Pragmatic Failure-Risk: test set, prompts, model outputs, and result
 
 ## これは何か
 
-次の発表で使ったデータです（v1.1。v1.0 との違いは、下の「v1.0 からの変更」）。
+次の発表で使ったデータです（v1.1.1。v1.0 との違いは、下の「v1.0 からの変更」と「訂正」）。
 
 - 山下夏輝（2026）「正解を提示しない語用論的フィードバックの設計 ― 学習資源と評価・訂正の「分業」の提案と予備的観察」日本語用論学会 第29回大会（2026年12月12日・13日、愛知大学）口頭発表。
 
@@ -106,6 +106,17 @@ Japanese L2 Pragmatic Failure-Risk: test set, prompts, model outputs, and result
 - 付け替えた理由：設計原則を外した比較は、配布した発表要旨に無いため、発表の本編から付録に移しました。
 - v1.0 の番号で見たいときは、タグ `v1.0` を開いてください。
 
+## 訂正（v1.1.1・2026-12-14）
+
+発話 h04 の出典 Pinto (2019) の DOI に誤りがあったので、直しました。
+
+- 誤：10.1016/j.lingua.2019.02.004（別の論文の DOI でした）。正：10.1016/j.lingua.2019.03.006。
+- 直したファイル：`dataset/JPFR-Base_v1.0.json`、`dataset/samples_v3.2.0.json`、`tables/付録A_データと区分.md`（表A-8）、`tables/付録E_生データの所在とmd5.md`。データの2つは、DOI の1か所だけが v1.1 と違います。
+- 表A-8 の文献の数は、31件から30件になりました（同じ文献が、DOI の違いで2件と数えられていました）。
+- モデルの返答と、結果の表の数値は、v1.1 と同じです。出典の欄は、モデルに渡していません。
+- `code/9755a1d/scripts/detector-eval/samples.json` は、実行した時点のコードの記録なので、直していません。
+- v1.1 のデータを見たいときは、タグ `v1.1` を開いてください。
+
 ## モデルと実行の条件
 
 - gemini-2.5-flash：API で呼び出しました。温度は 0.2 です。
@@ -155,7 +166,7 @@ Japanese L2 Pragmatic Failure-Risk: test set, prompts, model outputs, and result
 
 | 版 | 発表 |
 |---|---|
-| v1.0・v1.1 | 日本語用論学会 第29回大会（2026年12月）。v1.1 は、実験の番号を発表に合わせた版 |
+| v1.0・v1.1・v1.1.1 | 日本語用論学会 第29回大会（2026年12月）。v1.1 は、実験の番号を発表に合わせた版。v1.1.1 は、出典の DOI を1か所直した版 |
 
 （論文2〜4は、採択後に行を足します）
 
@@ -165,6 +176,6 @@ Data release for a study on pragmatic feedback to learners of Japanese that does
 "advisory support" (several ways of saying, with conditions) is separated from "detection support"
 (flag only clear pragmatic failure risks; never rewrite). This release contains the 40-utterance test set
 (JPFR-Base v1.0), all prompts, raw model outputs (gemini-2.5-flash, claude-sonnet-4-6; July 2026),
-and result tables with 95% CIs. v1.1 only renumbers the experiments to match the talk (the former Experiment 3 is now Experiment 2; the former Experiment 2 is now the "additional experiment", tables S-1 to S-4); the data and all numbers are unchanged from v1.0. Utterances were authored by the researcher; labels are single-rater and not yet validated by human panels.
+and result tables with 95% CIs. v1.1 only renumbers the experiments to match the talk (the former Experiment 3 is now Experiment 2; the former Experiment 2 is now the "additional experiment", tables S-1 to S-4); the data and all numbers are unchanged from v1.0. v1.1.1 corrects one DOI in the reference list of utterance h04 (Pinto 2019; correct DOI: 10.1016/j.lingua.2019.03.006); model outputs and all numbers are unchanged. Utterances were authored by the researcher; labels are single-rater and not yet validated by human panels.
 License: CC BY 4.0 (data, prompts, tables), MIT (scripts, code). Model outputs are subject to the providers' terms.
 Questions and collaboration proposals: please open an issue in this repository.

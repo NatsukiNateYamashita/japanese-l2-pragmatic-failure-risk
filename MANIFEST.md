@@ -40,7 +40,7 @@
 | `runs/exp2_scene/claude_g07` | `評価結果_20260717_追加検証/results/probe2-2026-07-17T12-35-26-431Z` | 実験2 | 20 | 3 |
 | `runs/exp2_scene/claude_g08` | `評価結果_20260717_追加検証/results/probe2-2026-07-17T12-37-59-537Z` | 実験2 | 20 | 3 |
 
-## 2. ファイルの一覧（121個・合計 2,716,618 バイト）
+## 2. ファイルの一覧（121個・合計 2,716,445 バイト）
 
 | このリポジトリのパス | 元のパス | 取り込み方 | サイズ | md5 | 付録Eとの一致 |
 |---|---|---|---|---|---|
@@ -71,9 +71,9 @@
 | `code/b67dfd5/src/lib/ai/prompt-guard.ts` | `評価結果_20260716_v1ベースライン/コードスナップショット_b67dfd5/src/lib/ai/prompt-guard.ts` | 複写 | 2,518 | `b9ddb6e9266544d4e9c739c90ef8a618` | 対象外 |
 | `code/b67dfd5/src/prompts/pragmatic-error-correction.ts` | `評価結果_20260716_v1ベースライン/コードスナップショット_b67dfd5/src/prompts/pragmatic-error-correction.ts` | 複写 | 7,730 | `b73166420ed6af1091539f56e2e06356` | 対象外 |
 | `code/b67dfd5/src/prompts/pragmatic-error-detector.ts` | `評価結果_20260716_v1ベースライン/コードスナップショット_b67dfd5/src/prompts/pragmatic-error-detector.ts` | 複写 | 7,705 | `e86d89a6a8219d552c96959e9695e80d` | 対象外 |
-| `dataset/JPFR-Base_v1.0.json` | `検証データセット/語用論失敗リスク検証_基本版_JPFR-Base/JPFR-Base_v1.0.json` | 複写 | 46,997 | `7ce0618fcec0eb20dd8c3f59526c8173` | 一致（表E-2） |
+| `dataset/JPFR-Base_v1.0.json` | `検証データセット/語用論失敗リスク検証_基本版_JPFR-Base/JPFR-Base_v1.0.json` | 複写 | 46,997 | `5e5005523bcf48e81a85e335d5a13faa` | 一致（表E-2） |
 | `dataset/samples_v2.1.json` | `評価結果_20260716_v1ベースライン/samples_v2.1.json` | 複写 | 31,887 | `e205662d447213ba6bcc19002135aebf` | 一致（表E-2） |
-| `dataset/samples_v3.2.0.json` | `評価結果_20260717_追加検証/samples_v3.2.0.json` | 複写 | 63,819 | `2c35e133481ea9ab17591346204195a3` | 一致（表E-2） |
+| `dataset/samples_v3.2.0.json` | `評価結果_20260717_追加検証/samples_v3.2.0.json` | 複写 | 63,819 | `4c7bab803fce43a1b2fb1980abe7b4b7` | 一致（表E-2） |
 | `prompts/プロンプト全文_v01_c01.md` | `評価結果_20260716_v1ベースライン/プロンプト全文_v01_c01.md` | 複写 | 17,483 | `85d189a45a5bc9b48faa7680b6bbff75` | 一致（表E-2） |
 | `prompts/付録B_プロンプト全文.md` | `論文1_用論学会/実験記録/付録B_プロンプト全文.md` | 複写 | 33,079 | `e48294172e7d24ddb88c6611e73777b6` | 対象外 |
 | `runs/exp1_main/claude_2026-07-16/results.csv` | `評価結果_20260716_v1ベースライン/claude-sonnet_full3条件/results.csv` | 複写 | 17,024 | `ff35eb96d9d39aa4141689fd29c53d06` | 対象外 |
@@ -161,10 +161,10 @@
 | `scripts/60_数え直し.py` | `論文1_用論学会/60_数え直し.py` | 変換 | 25,420 | `0f4b916079fc90177990f14b72abd794` | 対象外（変換。元の md5 `dd58d82851ee8b57c9aa259130ee9e25`） |
 | `scripts/集計.py` | `論文1_用論学会/実験記録/scripts/集計.py` | 変換 | 42,298 | `b02357d24267a8429aed4c1e3364049b` | 対象外（変換。元の md5 `822cf85d7585fc286884219c220169e2`） |
 | `tables/00_一覧.md` | `論文1_用論学会/実験記録/00_一覧.md` | 複写 | 23,720 | `07c26f00f9b8cfd0a2ccddb5192ca114` | 対象外 |
-| `tables/付録A_データと区分.md` | `論文1_用論学会/実験記録/付録A_データと区分.md` | 複写 | 41,705 | `0898843bdb0a86d2e580a0522e90d575` | 対象外 |
+| `tables/付録A_データと区分.md` | `論文1_用論学会/実験記録/付録A_データと区分.md` | 複写 | 41,532 | `b784e290a90287fe512ed6bcd37a895f` | 対象外 |
 | `tables/付録C_結果の表.md` | `論文1_用論学会/実験記録/付録C_結果の表.md` | 複写 | 53,269 | `ca221f867e227274fcb3d44fa28786ae` | 対象外 |
 | `tables/付録D_用語と内部名の対応.md` | `論文1_用論学会/実験記録/付録D_用語と内部名の対応.md` | 複写 | 9,222 | `664e6f81a2cff883d8dab0fce87f6284` | 対象外 |
-| `tables/付録E_生データの所在とmd5.md` | `論文1_用論学会/実験記録/付録E_生データの所在とmd5.md` | 複写 | 12,562 | `c7da37dd58a0b4e6f6165acf4b8ea720` | 対象外 |
+| `tables/付録E_生データの所在とmd5.md` | `論文1_用論学会/実験記録/付録E_生データの所在とmd5.md` | 複写 | 12,562 | `6eb9b0498b19fbfab612bfc1cdbe129d` | 対象外 |
 
 ## 3. 変換（集計スクリプトのパスの対応表）
 

@@ -1,7 +1,7 @@
 # 付録A　データと区分
 
 このファイルは `scripts/集計.py` の出力である。手で直していない。
-出典：`評価結果_20260717_追加検証/samples_v3.2.0.json`（検証セットの版 3.2.0。md5 `2c35e133481ea9ab17591346204195a3`）
+出典：`評価結果_20260717_追加検証/samples_v3.2.0.json`（検証セットの版 3.2.0。md5 `4c7bab803fce43a1b2fb1980abe7b4b7`）
 
 - 発話は、開発者が作った。学習者が実際に書いた文ではない。個人の情報は含まない。
 - 区分は、発話の作成者が付けた。人による確認の結果は入っていない（`panel_label` は全件が空）。
@@ -156,25 +156,24 @@
 | 12 | Gu, Y. (1990). Politeness phenomena in modern Chinese. Journal of Pragmatics, 14(2), 237-257. https://doi.org/10.1016/0378-2166(90)90082-O | b09・c15・h03・h09・v09 |
 | 13 | Lee-Wong, S. M. (1994). Imperatives in requests: Direct or impolite—Observations from Chinese. Pragmatics, 4(4), 491-515. https://doi.org/10.1075/prag.4.4.01lee | c04・c07・h03・h07・v03・v13 |
 | 14 | Olshtain, E., & Weinbach, L. (1993). Interlanguage features of the speech act of complaining. In Kasper & Blum-Kulka (Eds.), Interlanguage Pragmatics (pp. 108-122). Oxford University Press. | c06・c14 |
-| 15 | Pinto, D. (2019). Shifting responsibilities: Student e-mail excuses and how faculty perceive them. Lingua, 222, 53-73. https://doi.org/10.1016/j.lingua.2019.02.004 | h04 |
-| 16 | Pinto, D. (2019). Shifting responsibilities: Student e-mail excuses and how faculty perceive them. Lingua, 222, 53-73. https://doi.org/10.1016/j.lingua.2019.03.006 | c05 |
-| 17 | Saito, H., & Beecken, M. (1997). An approach to instruction of pragmatic aspects: Implications of pragmatic transfer by American learners of Japanese. The Modern Language Journal, 81(3), 363-377. https://doi.org/10.1111/j.1540-4781.1997.tb05497.x | v05 |
-| 18 | Sohn, H.-M. (1999). The Korean Language. Cambridge University Press. | c13・v10 |
-| 19 | Takahashi, T., & Beebe, L. M. (1993). Cross-linguistic influence in the speech act of correction. In Kasper & Blum-Kulka (Eds.), Interlanguage Pragmatics (pp. 138-157). Oxford University Press. | c03・v11 |
-| 20 | 三宅和子 (1994)「感謝の対照研究―日英対照研究―文化・社会を反映する言語行動」『日本語学』13(8), 10-18. | v15 |
-| 21 | 任炫樹 (2004)「日韓断り談話に見られる理由表現マーカー―ウチ・ソト・ヨソという観点から―」『日本語科学』15, 22-44. https://doi.org/10.15084/00002120 | h06・v02・v08 |
-| 22 | 奥山洋子 (2005)「話題導入における日韓のポライトネス・ストラテジー比較―日本と韓国の大学生初対面会話資料を中心に―」『社会言語科学』8(1), 69-81. https://doi.org/10.19024/jajls.8.1_69 | c13 |
-| 23 | 曲志強・王娟 (2001)「日中日常"挨拶表現"再考」『比較社会文化研究』10, 27-36. https://cir.nii.ac.jp/crid/1390853651758546688 | v09 |
-| 24 | 朱莉 (2009)「現代日本語の二人称代名詞「あなた」に関する研究―中国で出版された教科書と日本で出版された教科書の分析を中心に―」『教育学研究紀要（CD-ROM版）』54, 691-696. https://bibdb.ninjal.ac.jp/bunken | b06 |
-| 25 | 朱莉 (2009)「現代日本語の二人称代名詞「あなた」に関する研究―中国で出版された教科書と日本で出版された教科書の分析を中心に―」『教育学研究紀要（CD-ROM版）』54, 691-696. https://bibdb.ninjal.ac.jp/bunken/ja/article/100000167568 | c07・v06 |
-| 26 | 柳慧政 (2012)『依頼談話の日韓対照研究―談話の構造・ストラテジーの観点から―』笠間書院. | b04・b13・c10・h02 |
-| 27 | 生駒知子・志村明彦 (1993)「英語から日本語へのプラグマティック・トランスファー―「断り」という発話行為について―」『日本語教育』79, 41-52. https://cir.nii.ac.jp/crid/1520290882007404928 | b01・c12・h01・v01 |
-| 28 | 米澤陽子 (2016)「二人称代名詞「あなた」に関する調査報告」『日本語教育』163. https://www.jstage.jst.go.jp/article/nihongokyoiku/163/0/163_64/_article/-char/ja/ | b06・c07・v06 |
-| 29 | 荻野綱男・金東俊・梅田博之・羅聖淑・盧顕松 (1990)「日本語と韓国語の聞き手に対する敬語用法の比較対照」『朝鮮学報』136, 1-51. https://ndlsearch.ndl.go.jp/books/R000000004-I3372047 | c11・h08・v04・v10 |
-| 30 | 藤森弘子 (1995)「日本語学習者に見られる「弁明」意味公式の形式と使用―中国人・韓国人学習者の場合―」『日本語教育』87, 79-90. https://cir.nii.ac.jp/crid/1520290882611456640 | v02 |
-| 31 | 어수정 (2011)「ウチ・ソト関係をめぐる韓国人の日本語学習者の日本語敬語の誤用についての研究」『日語日文學』49, 79-94. https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001530095 | c11 |
+| 15 | Pinto, D. (2019). Shifting responsibilities: Student e-mail excuses and how faculty perceive them. Lingua, 222, 53-73. https://doi.org/10.1016/j.lingua.2019.03.006 | c05・h04 |
+| 16 | Saito, H., & Beecken, M. (1997). An approach to instruction of pragmatic aspects: Implications of pragmatic transfer by American learners of Japanese. The Modern Language Journal, 81(3), 363-377. https://doi.org/10.1111/j.1540-4781.1997.tb05497.x | v05 |
+| 17 | Sohn, H.-M. (1999). The Korean Language. Cambridge University Press. | c13・v10 |
+| 18 | Takahashi, T., & Beebe, L. M. (1993). Cross-linguistic influence in the speech act of correction. In Kasper & Blum-Kulka (Eds.), Interlanguage Pragmatics (pp. 138-157). Oxford University Press. | c03・v11 |
+| 19 | 三宅和子 (1994)「感謝の対照研究―日英対照研究―文化・社会を反映する言語行動」『日本語学』13(8), 10-18. | v15 |
+| 20 | 任炫樹 (2004)「日韓断り談話に見られる理由表現マーカー―ウチ・ソト・ヨソという観点から―」『日本語科学』15, 22-44. https://doi.org/10.15084/00002120 | h06・v02・v08 |
+| 21 | 奥山洋子 (2005)「話題導入における日韓のポライトネス・ストラテジー比較―日本と韓国の大学生初対面会話資料を中心に―」『社会言語科学』8(1), 69-81. https://doi.org/10.19024/jajls.8.1_69 | c13 |
+| 22 | 曲志強・王娟 (2001)「日中日常"挨拶表現"再考」『比較社会文化研究』10, 27-36. https://cir.nii.ac.jp/crid/1390853651758546688 | v09 |
+| 23 | 朱莉 (2009)「現代日本語の二人称代名詞「あなた」に関する研究―中国で出版された教科書と日本で出版された教科書の分析を中心に―」『教育学研究紀要（CD-ROM版）』54, 691-696. https://bibdb.ninjal.ac.jp/bunken | b06 |
+| 24 | 朱莉 (2009)「現代日本語の二人称代名詞「あなた」に関する研究―中国で出版された教科書と日本で出版された教科書の分析を中心に―」『教育学研究紀要（CD-ROM版）』54, 691-696. https://bibdb.ninjal.ac.jp/bunken/ja/article/100000167568 | c07・v06 |
+| 25 | 柳慧政 (2012)『依頼談話の日韓対照研究―談話の構造・ストラテジーの観点から―』笠間書院. | b04・b13・c10・h02 |
+| 26 | 生駒知子・志村明彦 (1993)「英語から日本語へのプラグマティック・トランスファー―「断り」という発話行為について―」『日本語教育』79, 41-52. https://cir.nii.ac.jp/crid/1520290882007404928 | b01・c12・h01・v01 |
+| 27 | 米澤陽子 (2016)「二人称代名詞「あなた」に関する調査報告」『日本語教育』163. https://www.jstage.jst.go.jp/article/nihongokyoiku/163/0/163_64/_article/-char/ja/ | b06・c07・v06 |
+| 28 | 荻野綱男・金東俊・梅田博之・羅聖淑・盧顕松 (1990)「日本語と韓国語の聞き手に対する敬語用法の比較対照」『朝鮮学報』136, 1-51. https://ndlsearch.ndl.go.jp/books/R000000004-I3372047 | c11・h08・v04・v10 |
+| 29 | 藤森弘子 (1995)「日本語学習者に見られる「弁明」意味公式の形式と使用―中国人・韓国人学習者の場合―」『日本語教育』87, 79-90. https://cir.nii.ac.jp/crid/1520290882611456640 | v02 |
+| 30 | 어수정 (2011)「ウチ・ソト関係をめぐる韓国人の日本語学習者の日本語敬語の誤用についての研究」『日語日文學』49, 79-94. https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001530095 | c11 |
 
-- 発話54件のうち、文献が付いている発話は49件である。文献は31件である。検証セット40件には、40件すべてに文献が付いている。
+- 発話54件のうち、文献が付いている発話は49件である。文献は30件である。検証セット40件には、40件すべてに文献が付いている。
 - 文献は、発話のもとにした現象（母語から持ち込まれやすい言い方）を報告した先行研究である。
 - 検証セットの説明には、発話は作成者が作ったと書いてある。発話の文を文献から引用した、という記録はない。
 - 文献が実在することは、作成者が2026年7月16日に、論文のデータベースで確かめた（`評価結果_20260716_v1ベースライン/README.md`）。
